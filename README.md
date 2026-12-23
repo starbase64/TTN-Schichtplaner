@@ -1,8 +1,8 @@
 # TTN Schichtplaner
 
-[Android-App herunterladen · 0.1.1](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.2](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
-Testversion für Android ab 11. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine erste Bruttovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+Testversion für Android ab 11. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
 ## Kalender
 
@@ -16,11 +16,19 @@ Die Vorgabe für Gruppe 2 ist zweimal Früh, zweimal Spät, zweimal Nacht und vi
 
 Unter **Eigenen Rhythmus anlegen** einen Namen und ein Referenzdatum wählen, dann die Tage der Reihe nach antippen. Die Folge wiederholt sich in beide Richtungen. Bis zu zehn eigene Folgen lassen sich speichern, bearbeiten, aktivieren und löschen. Es gilt jeweils ein Rhythmus für den ganzen Kalender. Tagesänderungen und manuelle Entscheidungen bleiben bestehen. Die Standortprüfung verwendet denselben Plan wie der Kalender.
 
+## Netto am Monatsende
+
+Unter **Lohn → Nettovorschau einrichten** die Angaben der Abrechnung übernehmen. Nach dem Speichern steht die geschätzte Auszahlung oben im Kalender. Antippen öffnet die Aufschlüsselung. Unter **Lohn** kann man die Vorschau ausschalten und das lokale Steuerprofil separat löschen. Der CSV-Export enthält keine Steuerdaten.
+
+Die Berechnung verwendet für alle Monate den [Programmablaufplan des BMF 2026](https://www.bmf-steuerrechner.de/interface/pseudocodes.xhtml) für laufenden Arbeitslohn und reguläre gesetzliche Sozialversicherung. Steuerklasse, Faktor IV, Kirchensteuersatz, Kinderfreibeträge, Freibetrag und Hinzurechnung nach ELStAM eintragen. Für die Pflegeversicherung zählen Elternstatus, berücksichtigungsfähige Kinder unter 25 und Beschäftigung in Sachsen separat. Bei der Krankenkasse den vollen Zusatzbeitrag angeben. Beispielwert 2,9 %. Nettoabzüge und Nettozahlungen ändern nur die Auszahlung.
+
+Die optionale Schätzung für [begünstigte Zuschläge](https://www.gesetze-im-internet.de/estg/__3b.html) rechnet mit den acht Planstunden, dem Stundenlohn als Grundlohn, NRW-Feiertagen und getrennten Grenzen für Steuer und [Sozialversicherung](https://www.gesetze-im-internet.de/svev/__1.html). Zuschläge für Spät- und Nachtarbeit werden nur innerhalb der Nachtzeiten berücksichtigt, Samstagszuschläge bleiben regulär abgabenpflichtig. Tatsächliche Arbeitszeiten und die Abrechnung des Betriebs können abweichen. Andere Steuerjahre, Mini- und Midijobs, private Krankenversicherung, Altersentlastung, Sonderzahlungen und zeitversetzt abgerechnete Zulagen sind nicht gesondert modelliert.
+
 ## Lohn
 
 Zuerst den Beispielwert für den persönlichen Stundenlohn ändern. Den tariflichen Ecklohn separat einstellen. Über die Untermenüs lassen sich Urlaubszulage, Lärm, Temperatur, eigene Zulage, Schicht-, Wochenend-, Feiertags- und Mehrarbeitszuschläge ändern. Die Vorgaben sind Modellwerte. Änderungen wirken für alle angezeigten Monate.
 
-Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden, Sonderzahlungen, Rückrechnungen, Steuer und Sozialversicherung sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
+Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden, Sonderzahlungen und Rückrechnungen sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
 
 ## Arbeitsort
 
