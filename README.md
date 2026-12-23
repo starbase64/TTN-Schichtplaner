@@ -1,8 +1,20 @@
 # TTN Schichtplaner
 
-[Android-App herunterladen · 0.1.2](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.3](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Erster Start
+
+Bei einer Neuinstallation fragt der Assistent die Einstellungen einzeln ab. Bei einem Update bleiben die bisherigen Angaben erhalten. Unter **Info → Einrichtungsassistent starten** kannst du ihn jederzeit öffnen. Antworten werden schrittweise gespeichert. „Zurück“ ermöglicht Änderungen. Ohne Nettovorschau werden die Steuerfragen übersprungen.
+
+## Zulagen und Dokumente
+
+Unter **Lohn → Zulagen Schritt für Schritt** oder bei der ersten Einrichtung kannst du einzelne Zuschläge festlegen oder später Dokumente einlesen. Überprüfe auch vorhandene Beispielsätze. Als Grundlage sind feste Euro je Stunde, Prozent vom persönlichen Stundenlohn oder Prozent vom Ecklohn möglich. Die Vorschau zeigt nur den Aufschlag. Bei ungewöhnlichen Eingaben fragt der Assistent nach. Die Prüfung ersetzt keinen Tarifvergleich.
+
+Unter **Dokumente** eine eigene vertrauenswürdige Datei auswählen oder Text einfügen. Geeignet sind TXT, CSV und ab Android 15 PDFs mit Text. Grenzen sind 12 MB, bei Text 2 MB, bei PDF 30 Seiten. Ein Foto oder Scan ohne Textebene funktioniert nicht. Die App sucht pro Zeile eine Bezeichnung oder bekannte SAP-Lohnart zusammen mit genau einem Satz wie „Spätarbeit 12,5 % vom Ecklohn“ oder „Lärmzulage 0,21 €/h“. Die Zuordnung kann bei anderen Betrieben abweichen. Fehlt die Bezugsbasis, ist die Annahme markiert. Verteilte PDF-Spalten, reine Summen oder mehrere Sätze in derselben Zeile können eine manuelle Eingabe erfordern.
+
+Nur ausgewählte Vorschläge werden übernommen. Pro Zulagenart ist eine Alternative möglich. Nicht ausgewählte Einstellungen bleiben unverändert. Bei erkannten Vorschlägen speichert die App die vollständige Eingabe lokal, auch wenn du die Vorschläge verwirfst. Unter Dokumente kannst du die Datei erneut prüfen oder löschen. Übernommene Sätze bleiben beim Löschen einer Datei erhalten. Dokumente werden nicht hochgeladen.
 
 ## Kalender
 
@@ -30,7 +42,7 @@ Zuerst den Beispielwert für den persönlichen Stundenlohn ändern. Den tariflic
 
 Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden, Sonderzahlungen und Rückrechnungen sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
 
-## Arbeitsort
+## Orte
 
 1. **Auf Karte wählen** funktioniert auch von zu Hause. Eine Adresse oder Koordinaten mit Dezimalpunkt eingeben, Ziel antippen oder die Karte verschieben und ab Zoom 13 die Mitte übernehmen. Ort benennen und speichern. Die Adresse wird über den Geocoderdienst des Geräts gesucht. Bei fehlendem Dienst die Karte direkt bedienen. Alternativ am Arbeitsplatz GPS verwenden.
 2. Bis zu fünf Arbeitsorte sind möglich. Der gemeinsame Radius beträgt anfangs 300 m. **Standort testen** prüft ohne Buchung den nächsten Ort. Änderungen an den Arbeitsorten oder am Radius setzen offene Treffer zurück.
@@ -38,11 +50,15 @@ Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante
 4. Für Stichproben auch an freien Tagen **Auch Zusatzschichten erkennen** einschalten. Das umfasst dann alle drei Zeitfenster, auch in der Freizeit. Ohne diese Option prüft die App nur geplante Arbeitsschichten. Für eine Meldung am Handy Benachrichtigungen erlauben.
 5. Unter Kalender → Tagesstatus die letzte automatische Prüfung kontrollieren. Bei fehlenden Prüfungen Gerätestandort, Berechtigungen und Akku-Beschränkungen prüfen.
 
-Android plant etwa alle 45 Minuten eine Gelegenheit zur Prüfung ein. Der Zeitpunkt kann sich verschieben. Ein Treffer erfordert eine frische Position mit ausreichender Genauigkeit innerhalb des Radius. Drei verschiedene Halbstundenfelder mit mindestens zwei Stunden zwischen erstem und letztem Treffer bestätigen die Schicht. Fehlende Messungen lassen den Eintrag offen.
+Android plant etwa alle 45 Minuten eine Gelegenheit zur Prüfung ein. Der Zeitpunkt kann sich verschieben. Ein Treffer erfordert eine frische Position mit ausreichender Genauigkeit innerhalb des Radius. Bei geplanten Diensten bestätigen drei verschiedene Halbstundenfelder mit mindestens zwei Stunden zwischen erstem und letztem Treffer die Schicht. Fehlende Messungen lassen den Eintrag offen.
 
 ## Ungeplante Schicht
 
-Bei bestätigter Anwesenheit außerhalb des Plans erscheint eine Rückfrage im Kalender und, wenn erlaubt, eine Benachrichtigung. Zeitfenster und Buchungsart prüfen, dann bestätigen. Zur Wahl stehen Auszahlung, Arbeitszeitkonto, Schichttausch, Schulung, sonstiger Einsatz und „Nicht gearbeitet“. Der Vorschlag wechselt nach zwei bereits zur Auszahlung zugeordneten früheren Extras desselben Monats zum Arbeitszeitkonto. Die Auswahl ist änderbar. „Später“ hält die Frage offen. Manuelle Entscheidungen haben Vorrang.
+Außerhalb des Plans reichen zwei Treffer in verschiedenen Halbstunden mit mindestens 20 Minuten Abstand für eine Rückfrage. Ohne Bestätigung gibt es keinen Arbeitshaken und keine zusätzliche Vergütung. Bei privatem Besuch „Nein“ auswählen. Bei einem erkannten Aufenthalt erscheint eine Rückfrage im Kalender und, wenn erlaubt, eine Benachrichtigung. Zeitfenster und Buchungsart prüfen, dann bestätigen. Zur Wahl stehen Auszahlung, Arbeitszeitkonto, Schichttausch, Schulung, sonstiger Einsatz und „Nicht gearbeitet“. Der Vorschlag wechselt nach zwei bereits zur Auszahlung zugeordneten früheren Extras desselben Monats zum Arbeitszeitkonto. Die Auswahl ist änderbar. „Später“ hält die Frage offen. Manuelle Entscheidungen haben Vorrang.
+
+Eine Schulung kann über eine Rückfrage oder über **Kalender → Tag → Schulung erfassen** gebucht werden. Startfenster auswählen und 15 bis 480 bezahlte Minuten bestätigen. Für künftige Schulungen im Tagesplan „Schulung“ wählen. Im selben Zeitfenster ersetzt die Schulung die Schicht zum Grundlohn. Kurze Besuche können zwischen den Stichproben liegen. Längere Besuche können mehrere Rückfragen erzeugen. Die Gesamtdauer nur einmal erfassen.
+
+Unter **Orte** kannst du freiwillig dein Zuhause als Ausschlussbereich speichern. Innerhalb von 100 m zuzüglich Messunsicherheit werden keine Arbeitstreffer gewertet. Bei überlappenden Orten diese Funktion weglassen.
 
 ## Info und Datenschutz
 
