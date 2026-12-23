@@ -1,29 +1,43 @@
 # TTN Schichtplaner
 
-[Android-App herunterladen · 0.1.0](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.1](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
-Erste Testversion für Android ab 11. Die App verbindet einen rollierenden Schichtkalender mit einer freiwilligen Anwesenheitserkennung. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+Testversion für Android ab 11. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine erste Bruttovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
-## Einrichtung
+## Kalender
 
-1. Im Kalender die Schichtgruppe prüfen. Vorgabe ist Gruppe 2. Der Rhythmus umfasst zweimal Früh, zweimal Spät, zweimal Nacht und vier freie Tage. Die Gruppen sind um zwei Tage versetzt. Am 1. September 2026 beginnt für Gruppe 2 die erste Spätschicht.
-2. Direkt am Arbeitsplatz unter **Arbeitsort → Hier ist mein Arbeitsort** die genaue Position erlauben und den Ort bestätigen. Der voreingestellte Radius beträgt 300 Meter. Den Mittelpunkt möglichst im Arbeitsbereich setzen. „Standort testen“ zeigt Abstand und Genauigkeit, ohne eine Buchung anzulegen.
-3. Für die Erkennung bei geschlossener App unter **Android-Berechtigungen → Berechtigungen → Standort** den genauen Standort und **Immer zulassen** wählen. Dann in der App **Automatik einschalten**. Der Schichtplan ist auch ohne Standortfreigabe nutzbar.
-4. Standardmäßig werden nur geplante Arbeitszeiten geprüft. Für tägliche Stichproben einschließlich freier Tage **Auch Zusatzschichten erkennen** einschalten. Das umfasst dann alle drei Zeitfenster, auch in der Freizeit. Alternativ eine einzelne Zusatzschicht im Kalender eintragen.
-5. Unter **Heute** die letzte automatische Prüfung kontrollieren. Für den ersten Praxistest das Handy während der Schicht wie gewohnt verwenden und nach einigen Stunden die Treffer ansehen. Bei fehlenden Prüfungen Standortfreigabe, Gerätestandort und die Akku-Beschränkung der App kontrollieren.
+Die App startet im aktuellen Monat. Den Tag antippen, um Plan oder Anwesenheit zu bearbeiten. F steht für Früh (06–14 Uhr), S für Spät (14–22 Uhr), N für Nacht (22–06 Uhr), der Strich für frei. Es gilt deutsche Ortszeit. Die Nacht zählt zum Datum des Schichtbeginns. Ein Haken zeigt erfasste Arbeit an, ein Punkt einzelne unbestätigte Treffer. Die Buchstaben zeigen weiter den Plan.
 
-## So zählt die App
+Unter dem Monat stehen Rückfragen und der Tagesstatus. Beim Monats-CSV-Export entstehen drei Zeilen je Kalendertag mit Plan, Zeitfenster, Status und Trefferzahl, ohne Koordinaten.
 
-Früh ist 06–14 Uhr, Spät 14–22 Uhr und Nacht 22–06 Uhr, jeweils in deutscher Ortszeit. Die Nacht zählt zum Datum des Schichtbeginns. Kurz nach Mitternacht zeigt „Heute“ deshalb den Schichttag des Vorabends.
+## Rhythmus
 
-Android plant etwa alle 45 Minuten eine Gelegenheit zur Prüfung ein. Der Zeitpunkt kann sich verschieben. Ein Treffer erfordert eine frische Position mit ausreichender Genauigkeit innerhalb des Radius. Drei verschiedene Halbstundenfelder mit mindestens zwei Stunden zwischen erstem und letztem Treffer bestätigen „Gearbeitet“. Die App prüft danach weiter. Fehlende Messungen lassen den Eintrag offen. Ein vorbeifahrendes Telefon oder ein einzelner kurzer Besuch reicht nicht aus.
+Die Vorgabe für Gruppe 2 ist zweimal Früh, zweimal Spät, zweimal Nacht und vier freie Tage. Die fünf Gruppen sind um zwei Tage versetzt. Am 1. September 2026 beginnt für Gruppe 2 die erste Spätschicht.
 
-Im Kalender auf ein Datum tippen, dann das Zeitfenster auswählen und bei Bedarf manuell korrigieren. Manuelle Einträge haben Vorrang. „Automatik verwenden“ entfernt die Korrektur. Der Monats-CSV-Export enthält drei Zeilen je Kalendertag mit Plan, Zeitfenster, Status und Trefferzahl. Er enthält keine Koordinaten.
+Unter **Eigenen Rhythmus anlegen** einen Namen und ein Referenzdatum wählen, dann die Tage der Reihe nach antippen. Die Folge wiederholt sich in beide Richtungen. Bis zu zehn eigene Folgen lassen sich speichern, bearbeiten, aktivieren und löschen. Es gilt jeweils ein Rhythmus für den ganzen Kalender. Tagesänderungen und manuelle Entscheidungen bleiben bestehen. Die Standortprüfung verwendet denselben Plan wie der Kalender.
 
-## Datenschutz und Updates
+## Lohn
 
-Die Erkennung ist anfangs ausgeschaltet. Auf dem Gerät bleiben der Arbeitsort, Radius, Schichtplan, Korrekturen, belegte Zeitfelder, erster und letzter Treffer pro Schicht sowie der letzte Prüfstatus. Es entsteht kein GPS-Streckenprotokoll. Die App sendet keine Standort- oder Schichtdaten an GitHub oder einen Arbeitgeber. Android-Standortdienste können eigene Netzwerkdienste verwenden. Automatik und Arbeitsort sind getrennt abschaltbar bzw. löschbar. Unter Info lassen sich die lokalen Daten löschen. Exporte bleiben bestehen.
+Zuerst den Beispielwert für den persönlichen Stundenlohn ändern. Den tariflichen Ecklohn separat einstellen. Über die Untermenüs lassen sich Urlaubszulage, Lärm, Temperatur, eigene Zulage, Schicht-, Wochenend-, Feiertags- und Mehrarbeitszuschläge ändern. Die Vorgaben sind Modellwerte. Änderungen wirken für alle angezeigten Monate.
 
-Unter **Info** kannst du das Design wechseln und die Updateprüfung steuern. Die App fragt beim Start nach frühestens 24 Stunden seit der letzten erfolgreichen Prüfung eine kleine Versionsdatei von GitHub ab. GitHub erhält dabei technische Verbindungsdaten. Eine neuere Version lässt sich im Browser herunterladen und über Android bestätigen. Der manuelle Updatecheck bleibt verfügbar.
+Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden, Sonderzahlungen, Rückrechnungen, Steuer und Sozialversicherung sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
 
-Dieses Repository enthält die signierte APK, die Versionsinformation und diese Anleitung. Keine Zeiterfassung des Arbeitgebers und keine Entgeltabrechnung.
+## Arbeitsort
+
+1. **Auf Karte wählen** funktioniert auch von zu Hause. Eine Adresse oder Koordinaten mit Dezimalpunkt eingeben, Ziel antippen oder die Karte verschieben und ab Zoom 13 die Mitte übernehmen. Ort benennen und speichern. Die Adresse wird über den Geocoderdienst des Geräts gesucht. Bei fehlendem Dienst die Karte direkt bedienen. Alternativ am Arbeitsplatz GPS verwenden.
+2. Bis zu fünf Arbeitsorte sind möglich. Der gemeinsame Radius beträgt anfangs 300 m. **Standort testen** prüft ohne Buchung den nächsten Ort. Änderungen an den Arbeitsorten oder am Radius setzen offene Treffer zurück.
+3. **Automatik einschalten** und der Erkennung zustimmen. Zuerst den genauen Standort erlauben, danach „Immer zulassen“ selbst auswählen. Je nach Android-Version unter App-Info → Berechtigungen → Standort. Die App prüft die Freigabe und startet bei erfolgreicher Rückkehr. Falls der Vorgang unterbrochen wurde, erneut „Automatik einschalten“ wählen.
+4. Für Stichproben auch an freien Tagen **Auch Zusatzschichten erkennen** einschalten. Das umfasst dann alle drei Zeitfenster, auch in der Freizeit. Ohne diese Option prüft die App nur geplante Arbeitsschichten. Für eine Meldung am Handy Benachrichtigungen erlauben.
+5. Unter Kalender → Tagesstatus die letzte automatische Prüfung kontrollieren. Bei fehlenden Prüfungen Gerätestandort, Berechtigungen und Akku-Beschränkungen prüfen.
+
+Android plant etwa alle 45 Minuten eine Gelegenheit zur Prüfung ein. Der Zeitpunkt kann sich verschieben. Ein Treffer erfordert eine frische Position mit ausreichender Genauigkeit innerhalb des Radius. Drei verschiedene Halbstundenfelder mit mindestens zwei Stunden zwischen erstem und letztem Treffer bestätigen die Schicht. Fehlende Messungen lassen den Eintrag offen.
+
+## Ungeplante Schicht
+
+Bei bestätigter Anwesenheit außerhalb des Plans erscheint eine Rückfrage im Kalender und, wenn erlaubt, eine Benachrichtigung. Zeitfenster und Buchungsart prüfen, dann bestätigen. Zur Wahl stehen Auszahlung, Arbeitszeitkonto, Schichttausch, Schulung, sonstiger Einsatz und „Nicht gearbeitet“. Der Vorschlag wechselt nach zwei bereits zur Auszahlung zugeordneten früheren Extras desselben Monats zum Arbeitszeitkonto. Die Auswahl ist änderbar. „Später“ hält die Frage offen. Manuelle Entscheidungen haben Vorrang.
+
+## Info und Datenschutz
+
+Unter Info stehen Systemdesign, Pearl und Obsidian, die Updateprüfung und das Löschen der lokalen Daten zur Verfügung. Beim Start fragt die App nach frühestens 24 Stunden seit der letzten erfolgreichen Prüfung eine kleine Versionsdatei von GitHub ab. Die Prüfung lässt sich deaktivieren. Installation nach Bestätigung über Android.
+
+Die Standorterkennung ist anfangs aus. Lokal gespeichert werden Arbeitsorte, Radius, Lohnparameter, Schichtpläne, Korrekturen, Zeitfelder, erster und letzter Treffer pro Schicht sowie der letzte Prüfstatus. Kein GPS-Streckenprotokoll. Kein Zugriff auf ATOSS. Nur die Kartenansicht lädt Kartenkacheln von [OpenStreetMap](https://www.openstreetmap.org/copyright) und speichert sie zeitweise im Cache. Der Kartenanbieter erhält dadurch den angezeigten Ausschnitt und Verbindungsdaten. Adresssuchen können Anfragen an den Geocoderdienst auslösen. Android-Standortdienste können eigene Netzwerkdienste verwenden. An GitHub gehen bei Updateabrufen Verbindungsdaten, keine Arbeitsorte, Löhne oder Schichtpläne. Exportierte Dateien bleiben nach dem Löschen der App-Daten erhalten.
