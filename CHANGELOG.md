@@ -1,0 +1,29 @@
+# TTN Schichtplaner · Änderungsprotokoll
+
+## 0.1.6
+
+Datenquellen, Kalenderabgleich mit Vorschau und Wecker.
+
+## 0.1.5
+
+Zeitnachweise, Schlüsselabgleich und Tarifänderungen.
+
+## 0.1.4
+
+lokale OCR für Kamera, Bilder und PDF-Scans.
+
+## 0.1.3
+
+Einrichtung, Dokumente, Zulagen und Schulungsdauer.
+
+## 0.1.2
+
+Nettovorschau und persönliche Abzüge.
+
+## 0.1.1
+
+Kalenderstart, Rhythmen, Lohn, Karte und Schichtrückfragen.
+
+## 0.1.0
+
+Android-Testversion und Anleitung.
