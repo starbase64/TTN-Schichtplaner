@@ -2,9 +2,20 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.1.7](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.8](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Arbeitsbereich zeichnen · 0.1.8
+
+1. **Arbeitsort** öffnen, einen Ort bearbeiten oder auf der Karte wählen. Die Suche akzeptiert auch Breite und Länge mit Dezimalpunkt. Ab Zoom 13 kannst du zeichnen. In NRW zeigt **Luftbild NRW** die amtlichen Orthophotos. Außerhalb der Abdeckung zur Straßenkarte wechseln.
+2. **Erkennen** wählen und in das Werk tippen. In NRW zuerst **NRW · Nutzungsfläche** probieren. **NRW · Gebäude** sucht stattdessen eine einzelne Gebäudegrenze. Alternativ sucht OpenStreetMap nach passenden Flächen. Nur nach Zustimmung wird der angetippte Punkt bzw. ein kleiner Ausschnitt abgefragt. Kartierte Flächen können mehrere Firmen umfassen. Den Vorschlag vor der Übernahme prüfen.
+3. Über das Menü **Kreis ▾** lassen sich auch direkt Eckpunkte setzen oder ein Freihandumriss zeichnen. Die letzte Kante schließt automatisch. Im Modus **Bearbeiten** Punkte ziehen oder auf eine Kante tippen, um einen Punkt einzufügen. Für mehrere Konturen im Menü die passende auswählen. Mit **Punkt löschen** einen Eckpunkt antippen.
+4. **+ Fläche** erweitert den Umriss oder fügt ein getrenntes Werksteil hinzu. **− Fläche** schneidet Teile am Rand oder im Inneren heraus. Tippen oder ziehen wirkt wie ein Pinsel. Für große Flächen den Finger zum Ausgangspunkt zurückführen. Für feinere Pinselstriche näher heranzoomen. Über das Werkzeugmenü wieder **Karte bewegen** wählen. **Rückgängig** nimmt bis zu 40 Änderungen zurück.
+5. Mit **Übernehmen** bestätigen und den Ort speichern. Maximal 512 Eckpunkte und 17 Konturen je Ort. Bei zu vielen Punkten den Umriss vereinfachen. Bereits gespeicherte Kreise bleiben beim Update erhalten. Ein neuer Umriss ersetzt den Kreis des bearbeiteten Ortes. Weitere gespeicherte Arbeitsorte zählen zusätzlich.
+6. **Standort testen** prüft ohne Buchung. Eine ungenaue Messung an der Grenze ist kein sicherer Treffer. Die angezeigte Genauigkeit ist eine Schätzung, besonders in Hallen. Die Auflösung der Karte verbessert die GPS-Messung nicht.
+
+**Gelände teilen** · Unter Arbeitsort beim gewünschten Gelände **Exportieren** wählen. Die unverschlüsselte JSON-Datei enthält nur die Geometrie, bei Kreisen Mittelpunkt und Radius. Sie offenbart den Ort. Auf dem anderen Telefon **Gelände importieren** wählen, die Karte prüfen und als zusätzlichen Ort speichern. Für die vollständige Sicherung unter Info den Bereich **Orte und Umrisse** aktivieren. Dieser enthält auch gespeicherte Privatorte. Die Standortprüfung danach erneut einschalten.
 
 ## Erster Start
 
@@ -82,23 +93,31 @@ Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante
 ## Orte
 
 1. **Auf Karte wählen** funktioniert auch von zu Hause. Eine Adresse oder Koordinaten mit Dezimalpunkt eingeben, Ziel antippen oder die Karte verschieben und ab Zoom 13 die Mitte übernehmen. Ort benennen und speichern. Die Adresse wird über den Geocoderdienst des Geräts gesucht. Bei fehlendem Dienst die Karte direkt bedienen. Alternativ am Arbeitsplatz GPS verwenden.
-2. Bis zu fünf Arbeitsorte sind möglich. Der gemeinsame Radius beträgt anfangs 300 m. **Standort testen** prüft ohne Buchung den nächsten Ort. Änderungen an den Arbeitsorten oder am Radius setzen offene Treffer zurück.
+2. Bis zu fünf Arbeitsorte sind möglich. Kreise haben anfangs 300 m Radius und können einzeln angepasst werden. **Standort testen** prüft die gespeicherten Arbeitsbereiche ohne Buchung. Änderungen an den Arbeitsorten oder am Radius setzen offene Treffer zurück.
 3. **Automatik einschalten** und der Erkennung zustimmen. Zuerst den genauen Standort erlauben, danach „Immer zulassen“ selbst auswählen. Je nach Android-Version unter App-Info → Berechtigungen → Standort. Die App prüft die Freigabe und startet bei erfolgreicher Rückkehr. Falls der Vorgang unterbrochen wurde, erneut „Automatik einschalten“ wählen.
 4. Für Stichproben auch an freien Tagen **Auch Zusatzschichten erkennen** einschalten. Das umfasst dann alle drei Zeitfenster, auch in der Freizeit. Ohne diese Option prüft die App nur geplante Arbeitsschichten. Für eine Meldung am Handy Benachrichtigungen erlauben.
 5. Unter Kalender → Tagesstatus die letzte automatische Prüfung kontrollieren. Bei fehlenden Prüfungen Gerätestandort, Berechtigungen und Akku-Beschränkungen prüfen.
 
-Android plant etwa alle 45 Minuten eine Gelegenheit zur Prüfung ein. Der Zeitpunkt kann sich verschieben. Ein Treffer erfordert eine frische Position mit ausreichender Genauigkeit innerhalb des Radius. Bei geplanten Diensten bestätigen drei verschiedene Halbstundenfelder mit mindestens zwei Stunden zwischen erstem und letztem Treffer die Schicht. Fehlende Messungen lassen den Eintrag offen.
+Android plant etwa alle 45 Minuten eine Gelegenheit zur Prüfung ein. Der Zeitpunkt kann sich verschieben. Ein Treffer erfordert eine frische Position mit ausreichender Genauigkeit innerhalb eines Arbeitsbereichs. Überlappt der Genauigkeitskreis eine Grenze, versucht die App nach frühestens fünf Minuten eine weitere Messung. Android kann beide Termine verschieben. Bei geplanten Diensten bestätigen zwei sichere Treffer in verschiedenen Halbstunden mit mindestens 30 Minuten Abstand ohne erfassten Austritt die Schicht. Das belegt keine durchgängige Anwesenheit. Fehlende Messungen lassen den Eintrag offen.
 
 ## Ungeplante Schicht
 
-Außerhalb des Plans reichen zwei Treffer in verschiedenen Halbstunden mit mindestens 20 Minuten Abstand für eine Rückfrage. Ohne Bestätigung gibt es keinen Arbeitshaken und keine zusätzliche Vergütung. Bei privatem Besuch „Nein“ auswählen. Bei einem erkannten Aufenthalt erscheint eine Rückfrage im Kalender und, wenn erlaubt, eine Benachrichtigung. Zeitfenster und Buchungsart prüfen, dann bestätigen. Zur Wahl stehen Auszahlung, Arbeitszeitkonto, Schichttausch, Schulung, sonstiger Einsatz und „Nicht gearbeitet“. Der Vorschlag wechselt nach zwei bereits zur Auszahlung zugeordneten früheren Extras desselben Monats zum Arbeitszeitkonto. Die Auswahl ist änderbar. „Später“ hält die Frage offen. Manuelle Entscheidungen haben Vorrang.
+Außerhalb des Plans reichen zwei Treffer in verschiedenen Halbstunden mit mindestens 30 Minuten Abstand für eine Rückfrage. Wird vorher ein Austritt gemessen, kann auch ein kurzer Besuch zur Prüfung erscheinen. Ohne Bestätigung gibt es keinen Arbeitshaken und keine zusätzliche Vergütung. Bei privatem Besuch „Nein“ auswählen. Bei einem erkannten Aufenthalt erscheint eine Rückfrage im Kalender und, wenn erlaubt, eine Benachrichtigung. Zeitfenster und Buchungsart prüfen, dann bestätigen. Zur Wahl stehen Auszahlung, Arbeitszeitkonto, Schichttausch, Schulung, sonstiger Einsatz und „Nicht gearbeitet“. Der Vorschlag wechselt nach zwei bereits zur Auszahlung zugeordneten früheren Extras desselben Monats zum Arbeitszeitkonto. Die Auswahl ist änderbar. „Später“ hält die Frage offen. Manuelle Entscheidungen haben Vorrang.
 
 Eine Schulung kann über eine Rückfrage oder über **Kalender → Tag → Schulung erfassen** gebucht werden. Startfenster auswählen und 15 bis 480 bezahlte Minuten bestätigen. Für künftige Schulungen im Tagesplan „Schulung“ wählen. Im selben Zeitfenster ersetzt die Schulung die Schicht zum Grundlohn. Kurze Besuche können zwischen den Stichproben liegen. Längere Besuche können mehrere Rückfragen erzeugen. Die Gesamtdauer nur einmal erfassen.
 
-Unter **Orte** kannst du freiwillig dein Zuhause als Ausschlussbereich speichern. Innerhalb von 100 m zuzüglich Messunsicherheit werden keine Arbeitstreffer gewertet. Bei überlappenden Orten diese Funktion weglassen.
+Unter **Arbeitsort** kannst du freiwillig dein Zuhause als Ausschlussbereich speichern. Innerhalb von 100 m zuzüglich Messunsicherheit werden keine Arbeitstreffer gewertet. Bei überlappenden Orten diese Funktion weglassen.
 
 ## Info und Datenschutz
 
 Unter Info stehen Systemdesign, Pearl und Obsidian, die Updateprüfung und das Löschen der lokalen Daten zur Verfügung. Beim Start fragt die App nach frühestens 24 Stunden seit der letzten erfolgreichen Prüfung eine kleine Versionsdatei von GitHub ab. Die Prüfung lässt sich deaktivieren. Installation nach Bestätigung über Android.
 
-Die Standorterkennung ist anfangs aus. Lokal gespeichert werden Arbeitsorte, Radius, Lohnparameter, Schichtpläne, Korrekturen, Zeitfelder, erster und letzter Treffer pro Schicht sowie der letzte Prüfstatus. Kein GPS-Streckenprotokoll. Kein Zugriff auf ATOSS. Nur die Kartenansicht lädt Kartenkacheln von [OpenStreetMap](https://www.openstreetmap.org/copyright) und speichert sie zeitweise im Cache. Der Kartenanbieter erhält dadurch den angezeigten Ausschnitt und Verbindungsdaten. Adresssuchen können Anfragen an den Geocoderdienst auslösen. Android-Standortdienste können eigene Netzwerkdienste verwenden. An GitHub gehen bei Updateabrufen Verbindungsdaten, keine Arbeitsorte, Löhne oder Schichtpläne. Exportierte Dateien bleiben nach dem Löschen der App-Daten erhalten.
+Die Standorterkennung ist anfangs aus. Lokal gespeichert werden Arbeitsorte, Radius, Lohnparameter, Schichtpläne, Korrekturen, Zeitfelder, erster und letzter Treffer pro Schicht sowie der letzte Prüfstatus. Kein GPS-Streckenprotokoll. Kein Zugriff auf ATOSS. Die Kartenansicht lädt bei Benutzung Kartenkacheln von [OpenStreetMap](https://www.openstreetmap.org/copyright) oder Luftbilder von Geobasis NRW und speichert sie zeitweise im Cache. Der Kartenanbieter erhält dadurch den angezeigten Ausschnitt und Verbindungsdaten. Adresssuchen können Anfragen an den Geocoderdienst auslösen. Android-Standortdienste können eigene Netzwerkdienste verwenden. An GitHub gehen bei Updateabrufen Verbindungsdaten, keine Arbeitsorte, Löhne oder Schichtpläne. Exportierte Dateien bleiben nach dem Löschen der App-Daten erhalten.
+
+## Kartendaten und Lizenzen
+
+- [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright) · ODbL. Optionale Abfrage über [Overpass](https://overpass-api.de/) und bei Fehlern [Private.coffee](https://overpass.private.coffee/). Bei fehlender Kartierung oder nicht verfügbarem Dienst bitte selbst zeichnen.
+- Geobasis NRW · [Digitale Orthophotos](https://www.wms.nrw.de/geobasis/wms_nw_dop?SERVICE=WMS&REQUEST=GetCapabilities) und [ALKIS vereinfacht](https://www.wfs.nrw.de/geobasis/wfs_nw_alkis_vereinfacht?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities) · [Datenlizenz Deutschland – Zero 2.0](https://www.govdata.de/dl-de/zero-2-0).
+- [JTS Topology Suite 1.20.0](https://github.com/locationtech/jts) · Eclipse Distribution License 1.0, Lizenztext in der App unter Info.
+
+Die Standortprüfung im Hintergrund berechnet die Lage lokal. Sie fragt keine Kartendienste ab.

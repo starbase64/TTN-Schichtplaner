@@ -1,5 +1,14 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.1.8
+
+- Betriebsflächen als Kreis, Freihandzeichnung oder Umriss mit verschiebbaren Punkten festlegen.
+- Luftbilder und amtliche Nutzungs- oder Gebäudeflächen für NRW. Optionale Umrisssuche über OpenStreetMap.
+- Plus- und Minusstift, getrennte Teilflächen, Aussparungen und Rückgängig.
+- Standorttest mit Genauigkeit und drei Zuständen. Bei Unsicherheit ein erneuter Versuch nach frühestens fünf Minuten.
+- Neue geplante Schichten benötigen zwei sichere Treffer mit mindestens 30 Minuten Abstand. Für ungeplante Besuche bleibt die Bestätigung erforderlich.
+- Einzelne Gelände als JSON austauschen und Umrisse in die Sicherung aufnehmen.
+
 ## 0.1.7
 
 - Einrichtung als JSON sichern und beim ersten Start oder unter Info wiederherstellen.
