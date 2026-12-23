@@ -2,13 +2,23 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.1.6](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.7](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
 ## Erster Start
 
 Bei einer Neuinstallation fragt der Assistent die Einstellungen einzeln ab. Bei einem Update bleiben die bisherigen Angaben erhalten. Unter **Info → Einrichtungsassistent starten** kannst du ihn jederzeit öffnen. Antworten werden schrittweise gespeichert. „Zurück“ ermöglicht Änderungen. Ohne Nettovorschau werden die Steuerfragen übersprungen.
+
+## Einrichtung sichern und übertragen · 0.1.7
+
+Unter **Info → Sicherung → Daten exportieren** Bereiche auswählen und die JSON-Datei an einem privaten Ort speichern. Sie ist unverschlüsselt und kann Lohn- und Steuerangaben enthalten. Orte und eigene Tageswerte lassen sich gesondert auswählen. Dokumente, GPS-Treffer, verbundene Kalenderkonten und Android-Freigaben werden nicht übertragen.
+
+Beim ersten Start oder unter **Info → Sicherung → Sicherung importieren** die Datei wählen, Vorschau und Bereiche prüfen und mit **Übernehmen** bestätigen. Eine Sicherung mit ausgewähltem Schichtrhythmus beendet den Einrichtungsassistenten. Vorhandene Werte mit gleichem Schlüssel werden ersetzt, andere bleiben erhalten. Datierte Regeln und externe Schichtpläne können Vorrang haben. Lege vor dem Import eine eigene Sicherung an. Es werden nur TTN-Sicherungen im Format 1 bis 2 MiB akzeptiert.
+
+Wecker beim Import ausdrücklich auswählen und Berechtigungen prüfen. Beim Übertragen von Orten die Standortprüfung neu aktivieren. Nach Übernahme von Plan, Lohnregeln, Datenquellen oder Kalendereinträgen den automatischen Kalenderabgleich bei Bedarf nach einer neuen Vorschau einschalten.
+
+Unter **Lohn → Lärm und Temperatur** kann die Berechnung auf erfasste Stunden begrenzt werden. Im Kalender den Tag öffnen und **Zulagenstunden** wählen. Je Zulage zählen höchstens acht Stunden pro Arbeitstag, ohne Eintrag null.
 
 ## Dokumente ab Version 0.1.6
 

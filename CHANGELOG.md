@@ -1,5 +1,11 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.1.7
+
+- Einrichtung als JSON sichern und beim ersten Start oder unter Info wiederherstellen.
+- Sieben Bereiche einzeln auswählen und Werte vor der Übernahme prüfen.
+- Lärm- und Temperaturzulagen wahlweise nach erfassten Stunden je Arbeitstag berechnen.
+
 ## 0.1.6
 
 Datenquellen, Kalenderabgleich mit Vorschau und Wecker.
