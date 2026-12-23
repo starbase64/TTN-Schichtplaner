@@ -1,6 +1,6 @@
 # TTN Schichtplaner
 
-[Android-App herunterladen · 0.1.5](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.6](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
@@ -8,7 +8,7 @@ Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Sc
 
 Bei einer Neuinstallation fragt der Assistent die Einstellungen einzeln ab. Bei einem Update bleiben die bisherigen Angaben erhalten. Unter **Info → Einrichtungsassistent starten** kannst du ihn jederzeit öffnen. Antworten werden schrittweise gespeichert. „Zurück“ ermöglicht Änderungen. Ohne Nettovorschau werden die Steuerfragen übersprungen.
 
-## Dokumente ab Version 0.1.5
+## Dokumente ab Version 0.1.6
 
 Nach dem Einlesen schlägt die App eine Dokumentart vor. Bei Mischbelegen oder unklaren Formaten bitte den passenden Teil wählen und den Leistungsmonat prüfen. Bei früher importierten Dateien einmal „Vorschläge prüfen“ öffnen, um den Abgleich einzurichten.
 
