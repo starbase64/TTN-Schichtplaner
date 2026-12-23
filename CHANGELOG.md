@@ -1,5 +1,12 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.1.9
+
+- Einheitliche Kartenschaltflächen in Pearl und Obsidian, mehr Abstand zur Android-Navigation und scrollbar angeordnete Werkzeuge bei wenig Platz.
+- Ruhige Ansicht nach der Erkennung. Die Größe der Eckpunkte passt sich beim Bearbeiten an den Zoom an.
+- Fläche in m² und ha, einstellbare Deckkraft und Sicherung der Anzeigeeinstellung.
+- Live-Standort mit blauem Punkt, Genauigkeitskreis, Grenzabstand und Status für die geöffnete Fläche. Die Vorschau bucht keine Schichten.
+
 ## 0.1.8
 
 - Betriebsflächen als Kreis, Freihandzeichnung oder Umriss mit verschiebbaren Punkten festlegen.

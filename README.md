@@ -2,16 +2,24 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.1.8](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.9](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Karte und Live-Standort · 0.1.9
+
+Unter **Orte** den gespeicherten Arbeitsbereich öffnen und **Live-Standort** wählen. Die Vorschau benötigt den genauen Standort und läuft nur bei geöffneter Karte. Der blaue Punkt zeigt die Position des Telefons, der Kreis die gemeldete Genauigkeit. **Zu mir** verschiebt den Kartenausschnitt zur aktuellen Position. Dabei ruft die App die passenden Kartenkacheln vom ausgewählten Anbieter ab.
+
+Die Anzeige bewertet die aktuell geöffnete Fläche. Sie nennt den Abstand zur nächsten Grenze und zeigt **Innerhalb**, **Außerhalb** oder **Unsicher**. Bei einem zu alten Messwert verschwindet der Punkt. Der Arbeitsbereich bleibt während der Vorschau fest. **Live beenden** führt zur Bearbeitung zurück. **Schließen** verlässt die Karte. Die Vorschau speichert keine Standortmessungen und erzeugt keine Arbeitstreffer. Die getrennte Hintergrundprüfung bezieht alle gespeicherten Orte und den optionalen Ausschlussbereich Zuhause ein und läuft nach den bisherigen Regeln.
+
+Die Karte folgt dem ausgewählten Design. **Deckkraft** regelt die Sichtbarkeit der Füllung. Der Wert wird lokal gespeichert und ist Teil der Sicherung unter Design und Datenquellen. Die Flächenangabe in Quadratmetern und Hektar ist eine Näherung für den dargestellten Arbeitsbereich einschließlich aller Teilflächen und abzüglich der Aussparungen. Mit **Ansicht ▾ → Bearbeiten** werden die Eckpunkte sichtbar.
 
 ## Arbeitsbereich zeichnen · 0.1.8
 
 1. **Arbeitsort** öffnen, einen Ort bearbeiten oder auf der Karte wählen. Die Suche akzeptiert auch Breite und Länge mit Dezimalpunkt. Ab Zoom 13 kannst du zeichnen. In NRW zeigt **Luftbild NRW** die amtlichen Orthophotos. Außerhalb der Abdeckung zur Straßenkarte wechseln.
 2. **Erkennen** wählen und in das Werk tippen. In NRW zuerst **NRW · Nutzungsfläche** probieren. **NRW · Gebäude** sucht stattdessen eine einzelne Gebäudegrenze. Alternativ sucht OpenStreetMap nach passenden Flächen. Nur nach Zustimmung wird der angetippte Punkt bzw. ein kleiner Ausschnitt abgefragt. Kartierte Flächen können mehrere Firmen umfassen. Den Vorschlag vor der Übernahme prüfen.
 3. Über das Menü **Kreis ▾** lassen sich auch direkt Eckpunkte setzen oder ein Freihandumriss zeichnen. Die letzte Kante schließt automatisch. Im Modus **Bearbeiten** Punkte ziehen oder auf eine Kante tippen, um einen Punkt einzufügen. Für mehrere Konturen im Menü die passende auswählen. Mit **Punkt löschen** einen Eckpunkt antippen.
-4. **+ Fläche** erweitert den Umriss oder fügt ein getrenntes Werksteil hinzu. **− Fläche** schneidet Teile am Rand oder im Inneren heraus. Tippen oder ziehen wirkt wie ein Pinsel. Für große Flächen den Finger zum Ausgangspunkt zurückführen. Für feinere Pinselstriche näher heranzoomen. Über das Werkzeugmenü wieder **Karte bewegen** wählen. **Rückgängig** nimmt bis zu 40 Änderungen zurück.
+4. **+ Fläche** erweitert den Umriss oder fügt ein getrenntes Werksteil hinzu. **− Fläche** schneidet Teile am Rand oder im Inneren heraus. Tippen oder ziehen wirkt wie ein Pinsel. Für große Flächen den Finger zum Ausgangspunkt zurückführen. Für feinere Pinselstriche näher heranzoomen. Über das Werkzeugmenü wieder **Ansicht** wählen. **Rückgängig** nimmt bis zu 40 Änderungen zurück.
 5. Mit **Übernehmen** bestätigen und den Ort speichern. Maximal 512 Eckpunkte und 17 Konturen je Ort. Bei zu vielen Punkten den Umriss vereinfachen. Bereits gespeicherte Kreise bleiben beim Update erhalten. Ein neuer Umriss ersetzt den Kreis des bearbeiteten Ortes. Weitere gespeicherte Arbeitsorte zählen zusätzlich.
 6. **Standort testen** prüft ohne Buchung. Eine ungenaue Messung an der Grenze ist kein sicherer Treffer. Die angezeigte Genauigkeit ist eine Schätzung, besonders in Hallen. Die Auflösung der Karte verbessert die GPS-Messung nicht.
 
