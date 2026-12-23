@@ -2,9 +2,28 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.1.9](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.10](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Standortdiagnose · 0.1.10
+
+Unter **Orte → Standortdiagnose und CSV** oder **Info → Standortdiagnose und CSV** sind die automatischen Aufrufe der letzten 24 Stunden zusammengefasst. Das lokale Protokoll ist ab dem Update eingeschaltet. Die Standortautomatik selbst bleibt freiwillig und muss unter Orte aktiv sein. Vor dem Test den genauen Standort und „Immer zulassen“ prüfen. Im Protokoll lassen sich die Aufzeichnung ausschalten und die Einträge löschen.
+
+Über **CSV exportieren** stehen Automatik einschließlich Nachprüfung für 24 Stunden sowie alle Quellen für 24 Stunden oder sieben Tage zur Wahl. Die Zeiträume reichen vom Exportzeitpunkt zurück, auch über Mitternacht hinweg. Auf dem Gerät werden bei Zugriff Einträge über sieben Tage entfernt. Für Test und Live zusammen bleiben maximal 2.500 Einträge. Exportierte Dateien bleiben bestehen.
+
+- Eine Zeile je Aufruf. Start und Ende sind Ortszeiten für Berlin mit UTC-Versatz. Schichttag ist das Datum des Schichtbeginns. Der Zeitraum 00–06 Uhr zählt zur Nachtschicht des Vortags.
+- Automatik, Nachprüfung, manueller Test und Live-Vorschau sind getrennt. Auch übersprungene Aufrufe, fehlende Positionen und Abbrüche sind erkennbar. Wenn Android die App nicht aufruft, entsteht keine Zeile. Bei laufenden oder unterbrochenen Prüfungen kann der Abschluss fehlen.
+- Die Messzeit gehört zum gewählten Positionswert. Alter und Dauer sind in Millisekunden angegeben. Genauigkeit in Metern ist die Schätzung des Standortdienstes. Kleinere Werte bedeuten geringere geschätzte Unsicherheit. Der Randabstand ist innen positiv und außen negativ. Bei Live zählt der angezeigte Bereich, sonst die gespeicherten Arbeitsorte mit Ausschlussbereich. Trefferfelder zählen belegte halbstündige Zeitfenster.
+- Die CSV verwendet UTF-8, Semikolon und Dezimalkomma. Fehlende Messwerte bleiben leer. Es werden keine Koordinaten oder Ortsnamen protokolliert. Die Angaben können dennoch Arbeitszeiten erkennen lassen. Die Standortdiagnose ist von der Einstellungssicherung getrennt.
+
+## Widget für die Schnelleingabe
+
+Über **Info → Widget hinzufügen** oder im Widget-Menü des Startbildschirms **TTN Schicht ändern** auswählen. Tippen öffnet das Eingabefeld, das Mikrofon startet die deutsche Spracheingabe des Geräts. Die App bevorzugt Offline-Erkennung. Der installierte Sprachdienst kann Audio online verarbeiten. Bei fehlender Spracherkennung bleibt die Texteingabe verfügbar. Die App speichert weder Tonaufnahmen noch eine Befehlshistorie.
+
+Eine Änderung pro Eingabe, zum Beispiel „Morgen habe ich frei“, „Freitag Spätschicht“, „Heute bin ich krank“, „Am 24.12. habe ich Urlaub“ oder „Morgen nach Plan“. Die Vorschau zeigt Datum und bisherige sowie neue Schicht. Erst **Speichern** übernimmt die Tagesänderung und aktualisiert die Weckplanung. Der Rhythmus und bestehende manuelle Buchungen bleiben erhalten. „Nach Plan“ entfernt die Tagesabweichung. Bei aktivierter automatischer Kalendersynchronisierung gelten die bereits gewählten Einstellungen.
+
+„Heute“ und „morgen“ beziehen sich auf das Kalenderdatum in Berlin, auch während einer Nachtschicht. Ein Wochentag meint den nächsten passenden Tag einschließlich heute. Ein Datum ohne Jahr meint das nächste Vorkommen einschließlich heute. Für eine zurückliegende Nachtschicht nach Mitternacht das Startdatum oder „gestern“ angeben. Unklare Eingaben werden nicht gespeichert.
 
 ## Karte und Live-Standort · 0.1.9
 

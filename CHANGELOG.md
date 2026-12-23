@@ -1,5 +1,11 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.1.10
+
+- Lokale Standortdiagnose mit Aufrufzeiten, Messalter, geschätzter Genauigkeit, Lage, Trefferfeldern und übersprungenen Prüfungen.
+- CSV-Export für die letzten 24 Stunden oder sieben Tage. Automatik und Nachprüfungen sind separat exportierbar.
+- Homescreen-Widget „TTN Schicht ändern“ mit Textfeld, optionalem Diktat und Vorschau für einzelne Tagesänderungen.
+
 ## 0.1.9
 
 - Einheitliche Kartenschaltflächen in Pearl und Obsidian, mehr Abstand zur Android-Navigation und scrollbar angeordnete Werkzeuge bei wenig Platz.
