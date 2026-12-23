@@ -1,8 +1,8 @@
 # TTN Schichtplaner
 
-[Android-App herunterladen · 0.1.3](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.4](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
-Testversion für Android ab 11. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
 ## Erster Start
 
@@ -12,9 +12,19 @@ Bei einer Neuinstallation fragt der Assistent die Einstellungen einzeln ab. Bei 
 
 Unter **Lohn → Zulagen Schritt für Schritt** oder bei der ersten Einrichtung kannst du einzelne Zuschläge festlegen oder später Dokumente einlesen. Überprüfe auch vorhandene Beispielsätze. Als Grundlage sind feste Euro je Stunde, Prozent vom persönlichen Stundenlohn oder Prozent vom Ecklohn möglich. Die Vorschau zeigt nur den Aufschlag. Bei ungewöhnlichen Eingaben fragt der Assistent nach. Die Prüfung ersetzt keinen Tarifvergleich.
 
-Unter **Dokumente** eine eigene vertrauenswürdige Datei auswählen oder Text einfügen. Geeignet sind TXT, CSV und ab Android 15 PDFs mit Text. Grenzen sind 12 MB, bei Text 2 MB, bei PDF 30 Seiten. Ein Foto oder Scan ohne Textebene funktioniert nicht. Die App sucht pro Zeile eine Bezeichnung oder bekannte SAP-Lohnart zusammen mit genau einem Satz wie „Spätarbeit 12,5 % vom Ecklohn“ oder „Lärmzulage 0,21 €/h“. Die Zuordnung kann bei anderen Betrieben abweichen. Fehlt die Bezugsbasis, ist die Annahme markiert. Verteilte PDF-Spalten, reine Summen oder mehrere Sätze in derselben Zeile können eine manuelle Eingabe erfordern.
+### Lokale Texterkennung
 
-Nur ausgewählte Vorschläge werden übernommen. Pro Zulagenart ist eine Alternative möglich. Nicht ausgewählte Einstellungen bleiben unverändert. Bei erkannten Vorschlägen speichert die App die vollständige Eingabe lokal, auch wenn du die Vorschläge verwirfst. Unter Dokumente kannst du die Datei erneut prüfen oder löschen. Übernommene Sätze bleiben beim Löschen einer Datei erhalten. Dokumente werden nicht hochgeladen.
+Unter **Dokumente → Abrechnung fotografieren** die Kamera erlauben. Die App verwendet eine eigene Rückkameraansicht. Das Blatt gerade und gleichmäßig ausleuchten, möglichst nur den Tabellenbereich aufnehmen. In der Vorschau bei Bedarf drehen und **Lokal lesen** antippen. Das Foto wird nicht in die Galerie geschrieben.
+
+Alternativ unter **Bild oder Dokument auswählen** ein Foto, einen PDF-Scan oder eine Textdatei öffnen. Die Erkennung ist auch während der Einrichtung verfügbar. Für lokale Dateien braucht die OCR keine Internetverbindung. Bei Dateien aus einem Cloud-Ordner kann der gewählte Dateianbieter das Original herunterladen. Für reine Offline-Nutzung eine bereits auf dem Gerät vorhandene Datei verwenden.
+
+Unterstützt werden vom Gerät lesbare Fotos (z. B. JPEG und PNG), PDF, TXT und CSV. Grenzen sind 20 MB beim Dateiimport, bei Text 2 MB, bei PDF 30 Seiten. Ab Android 15 nutzt die App zuerst die PDF-Textebene und liest Seiten ohne erkannte Sätze als Bild. Auf älteren unterstützten Geräten liest sie jede Seite als Bild. Bei gespeicherten PDFs kann man die OCR für alle Seiten manuell starten.
+
+Das deutsche Sprachmodell ist in der APK enthalten. Tesseract arbeitet direkt auf dem Smartphone. Fotos, PDF-Inhalte und erkannte Zeilen werden von der App nicht an Server gesendet. Unter Info stehen die Lizenzen. Karten- und Updatefunktionen verwenden weiterhin ihre eigenen Internetverbindungen.
+
+Die App sucht pro Zeile eine Bezeichnung oder bekannte SAP-Lohnart zusammen mit genau einem Satz wie „Spätarbeit 12,5 % vom Ecklohn“ oder „Lärmzulage 0,21 €/h“. Die Zuordnung kann bei anderen Betrieben abweichen. Fehlt die Bezugsbasis, ist die Annahme markiert. Verteilte PDF-Spalten, reine Summen oder mehrere Sätze in derselben Zeile können eine manuelle Eingabe erfordern.
+
+Bitte vor allem Dezimalstellen, Einheiten, Zuordnung und Berechnungsbasis mit dem Original vergleichen. Über **Erkannten Text prüfen** lassen sich Zahlendreher und Zeilenumbrüche vor einer erneuten Auswertung korrigieren. Die Korrektur ändert das Original nicht. Nur ausgewählte Vorschläge werden übernommen. Pro Zulagenart ist eine Alternative möglich. Nicht ausgewählte Einstellungen bleiben unverändert. Bei erkannten Vorschlägen speichert die App die vollständige Eingabe lokal, auch wenn du die Vorschläge verwirfst. Unter Dokumente kannst du die Datei erneut prüfen oder löschen. Übernommene Sätze bleiben beim Löschen einer Datei erhalten. Dokumente werden nicht hochgeladen.
 
 ## Kalender
 
