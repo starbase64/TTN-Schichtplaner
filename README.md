@@ -1,6 +1,6 @@
 # TTN Schichtplaner
 
-[Android-App herunterladen · 0.1.4](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.1.5](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
@@ -8,13 +8,28 @@ Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Sc
 
 Bei einer Neuinstallation fragt der Assistent die Einstellungen einzeln ab. Bei einem Update bleiben die bisherigen Angaben erhalten. Unter **Info → Einrichtungsassistent starten** kannst du ihn jederzeit öffnen. Antworten werden schrittweise gespeichert. „Zurück“ ermöglicht Änderungen. Ohne Nettovorschau werden die Steuerfragen übersprungen.
 
+## Dokumente ab Version 0.1.5
+
+Nach dem Einlesen schlägt die App eine Dokumentart vor. Bei Mischbelegen oder unklaren Formaten bitte den passenden Teil wählen und den Leistungsmonat prüfen. Bei früher importierten Dateien einmal „Vorschläge prüfen“ öffnen, um den Abgleich einzurichten.
+
+- **Zeitnachweis** liest nach Möglichkeit Datum, Beginn, Ende, Pause oder Ist-Stunden. Für CSV eignen sich Spalten wie Datum, Kommen, Gehen, Pause, Code und Bezeichnung, getrennt mit Semikolon. Volle Datumsangaben wie 17.11.2026 verwenden. Zeitdauern können als 07:30 oder 7,50 angegeben werden. Ein Dienst über Mitternacht zählt zum Startdatum. Fehlende Pausen, mehrere Einträge pro Datum, unleserliche Zeilen oder andere Formate bitte selbst prüfen.
+- **Monatsvergleich** vergleicht vergangene Monate mit dem derzeit eingestellten Kalender samt bestätigten Extras. Die App kennzeichnet abweichende Stunden, Startzeiten mit mehr als einer Stunde Differenz und fehlende Tage. Keine automatische Kalenderkorrektur. Das ist kein vollständiger Nachweis der Anwesenheit.
+- **Entgeltabrechnung** zeigt mögliche Stundenwerte mit Originalzeile. Bitte den tatsächlichen Stundensatz wählen. Ein Monatsbetrag oder steuerlicher Grundlohn muss nicht der persönliche Stundenlohn sein. „Nur Beleg merken“ speichert einen Vergleichswert. „Ab diesem Monat anwenden“ ändert den Stundenlohn ab dem gewählten Monat. Frühere bestätigte Belegwerte dienen als Vergleich. Der Hinweis auf eine mögliche Erhöhung ist keine Bestätigung.
+- **Schlüssel und Zulagen** unterstützt Listen mit Code und Bezeichnung. Bei passendem Monat vergleicht die App Zeitnachweis und Abrechnung. Gleiche Stunden bei unterschiedlichen Codes sind ein unsicherer Hinweis. Unklare Codes antippen und die Bedeutung prüfen. Bestätigte Zuordnungen gelten geräteweit für diesen App-Datenbestand. Verwende nur Unterlagen derselben Person und desselben Abrechnungssystems. Zum Entfernen den Code erneut antippen. Eine geänderte Zuordnung wird beim erneuten Prüfen berücksichtigt. Auch nach Löschen des Belegs bleiben bestätigte Regeln und Zuordnungen erhalten.
+
+## Besonderheiten und Änderungen
+
+Unter **Dokumente → Besonderheit oder Änderung beschreiben** oder während der Einrichtung eine Regel mit Startmonat eingeben. Die lokale Textklassifikation unterstützt ausgewählte einfache Änderungen wie „Ab 01/2027 beträgt der Nachtzuschlag 25 % vom Ecklohn“ und „Ab Januar 2027 beträgt mein Stundenlohn 24,50 €“. Sie kann keine beliebigen Tarifverträge auslegen. Bei unklaren Angaben bleibt der Text als Entwurf gespeichert. Ein Beleg kann ergänzend eingelesen werden. Danach den Entwurf mit den ermittelten Werten vervollständigen. Vorschläge müssen bestätigt werden. Datierte Änderungen lassen sich einzeln unter Dokumente entfernen.
+
+**Hohe Feiertage** ist eine optionale betriebliche Einstellung unter Lohn. Im Modell zählen Neujahr, Oster- und Pfingstsonntag, der 1. Mai und der 25. Dezember. Bei aktivierter Regel werden Urlaub oder Krankheit an diesen Tagen als H ohne Lohn und ohne Urlaubstag gewertet. Über „Plan ändern“ lässt sich H auch für einen einzelnen solchen Tag wählen. Tatsächlich geleistete und gebuchte Arbeit bleibt vergütet. Fehlende Standorttreffer lösen keinen Abzug aus. Diese Zuordnung vor Verwendung mit dem eigenen Tarif abgleichen.
+
 ## Zulagen und Dokumente
 
 Unter **Lohn → Zulagen Schritt für Schritt** oder bei der ersten Einrichtung kannst du einzelne Zuschläge festlegen oder später Dokumente einlesen. Überprüfe auch vorhandene Beispielsätze. Als Grundlage sind feste Euro je Stunde, Prozent vom persönlichen Stundenlohn oder Prozent vom Ecklohn möglich. Die Vorschau zeigt nur den Aufschlag. Bei ungewöhnlichen Eingaben fragt der Assistent nach. Die Prüfung ersetzt keinen Tarifvergleich.
 
 ### Lokale Texterkennung
 
-Unter **Dokumente → Abrechnung fotografieren** die Kamera erlauben. Die App verwendet eine eigene Rückkameraansicht. Das Blatt gerade und gleichmäßig ausleuchten, möglichst nur den Tabellenbereich aufnehmen. In der Vorschau bei Bedarf drehen und **Lokal lesen** antippen. Das Foto wird nicht in die Galerie geschrieben.
+Unter **Dokumente → Beleg fotografieren** die Kamera erlauben. Die App verwendet eine eigene Rückkameraansicht. Das Blatt gerade und gleichmäßig ausleuchten, möglichst nur den Tabellenbereich aufnehmen. In der Vorschau bei Bedarf drehen und **Lokal lesen** antippen. Das Foto wird nicht in die Galerie geschrieben.
 
 Alternativ unter **Bild oder Dokument auswählen** ein Foto, einen PDF-Scan oder eine Textdatei öffnen. Die Erkennung ist auch während der Einrichtung verfügbar. Für lokale Dateien braucht die OCR keine Internetverbindung. Bei Dateien aus einem Cloud-Ordner kann der gewählte Dateianbieter das Original herunterladen. Für reine Offline-Nutzung eine bereits auf dem Gerät vorhandene Datei verwenden.
 
@@ -24,7 +39,7 @@ Das deutsche Sprachmodell ist in der APK enthalten. Tesseract arbeitet direkt au
 
 Die App sucht pro Zeile eine Bezeichnung oder bekannte SAP-Lohnart zusammen mit genau einem Satz wie „Spätarbeit 12,5 % vom Ecklohn“ oder „Lärmzulage 0,21 €/h“. Die Zuordnung kann bei anderen Betrieben abweichen. Fehlt die Bezugsbasis, ist die Annahme markiert. Verteilte PDF-Spalten, reine Summen oder mehrere Sätze in derselben Zeile können eine manuelle Eingabe erfordern.
 
-Bitte vor allem Dezimalstellen, Einheiten, Zuordnung und Berechnungsbasis mit dem Original vergleichen. Über **Erkannten Text prüfen** lassen sich Zahlendreher und Zeilenumbrüche vor einer erneuten Auswertung korrigieren. Die Korrektur ändert das Original nicht. Nur ausgewählte Vorschläge werden übernommen. Pro Zulagenart ist eine Alternative möglich. Nicht ausgewählte Einstellungen bleiben unverändert. Bei erkannten Vorschlägen speichert die App die vollständige Eingabe lokal, auch wenn du die Vorschläge verwirfst. Unter Dokumente kannst du die Datei erneut prüfen oder löschen. Übernommene Sätze bleiben beim Löschen einer Datei erhalten. Dokumente werden nicht hochgeladen.
+Bitte vor allem Dezimalstellen, Einheiten, Zuordnung und Berechnungsbasis mit dem Original vergleichen. Über **Erkannten Text prüfen** lassen sich Zahlendreher und Zeilenumbrüche vor einer erneuten Auswertung korrigieren. Die Korrektur ändert das Original nicht. Nur ausgewählte Vorschläge werden übernommen. Pro Zulagenart ist eine Alternative möglich. Nicht ausgewählte Einstellungen bleiben unverändert. Bei erkannten Dokumenten oder Codes speichert die App die vollständige Eingabe lokal, auch wenn du die Vorschläge verwirfst. Unter Dokumente kannst du die Datei erneut prüfen oder löschen. Übernommene Sätze bleiben beim Löschen einer Datei erhalten. Dokumente werden nicht hochgeladen.
 
 ## Kalender
 
@@ -48,7 +63,7 @@ Die optionale Schätzung für [begünstigte Zuschläge](https://www.gesetze-im-i
 
 ## Lohn
 
-Zuerst den Beispielwert für den persönlichen Stundenlohn ändern. Den tariflichen Ecklohn separat einstellen. Über die Untermenüs lassen sich Urlaubszulage, Lärm, Temperatur, eigene Zulage, Schicht-, Wochenend-, Feiertags- und Mehrarbeitszuschläge ändern. Die Vorgaben sind Modellwerte. Änderungen wirken für alle angezeigten Monate.
+Zuerst den Beispielwert für den persönlichen Stundenlohn ändern. Den tariflichen Ecklohn separat einstellen. Über die Untermenüs lassen sich Urlaubszulage, Lärm, Temperatur, eigene Zulage, Schicht-, Wochenend-, Feiertags- und Mehrarbeitszuschläge ändern. Die Vorgaben sind Modellwerte. Basiswerte gelten für alle Monate. Datierte Änderungen haben ab ihrem Startmonat Vorrang.
 
 Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden, Sonderzahlungen und Rückrechnungen sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
 
