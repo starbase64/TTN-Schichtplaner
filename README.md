@@ -2,9 +2,15 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.2.3](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.2.4](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Formulare und Karten · 0.2.4
+
+Die Karte passt den Platz für Werkzeuge dem Inhalt an. Bei geringer Bildschirmhöhe lässt sich der Werkzeugbereich nach oben wischen. Zoom und Übernehmen bleiben unten erreichbar.
+
+Bei der Sicherung zeigt „Lohnwerte anzeigen“ die einzelnen Beträge und Zuschläge. Ein- und Ausklappen ändert die Auswahl der zu sichernden Bereiche nicht. In langen Formularen lässt sich der Inhalt unabhängig von den Schaltflächen bewegen. Auf schmalen Bildschirmen können die Aktionen untereinander stehen.
 
 ## Aktualisieren und Sicherungen finden · 0.2.3
 

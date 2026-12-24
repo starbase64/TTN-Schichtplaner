@@ -1,5 +1,11 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.2.4
+
+- Flexibler Platz für Beschriftungen und Werkzeuge auf der Karte.
+- Viele Formulare übernehmen die Farben von Pearl und Obsidian. Die Aktionsleiste berücksichtigt die Textbreite, die Tastatur und die Systemleisten.
+- Lohnwerte beim Import und Export separat aufklappbar.
+
 ## 0.2.3
 
 - Updateprüfung bei jedem Öffnen, auch im Einrichtungsassistenten.
