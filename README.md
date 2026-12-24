@@ -2,9 +2,23 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.2.4](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.2.5](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Übersicht und Widget-Stapel · 0.2.5
+
+Die untere Leiste zeigt Übersicht, Menü und Info. Unter **Menü** liegen Tagesstatus, Schnelleingabe, Dokumente, Monats-CSV sowie die Einstellungen für Schichtrhythmus, Lohn, Wecker, Orte und Datenquellen. **Info** enthält unter anderem Backup, Design und Updates. Die bisherige Schnellzugriffskarte zeigt jetzt die heutige Schicht. Antippen öffnet die Schnelleingabe.
+
+1. Oben auf **Bearbeiten** tippen. Die Übersicht bleibt sichtbar.
+2. Eine Karte kurz antippen, um Farbe, Position oder bei geeigneten Karten die Breite zu ändern.
+3. Eine Karte gedrückt halten und ein Widget zum Stapel hinzufügen. „Verschieben“ übernimmt ein bereits sichtbares Widget mit seiner Farbe aus der bisherigen Position.
+4. Zum Wechseln im Stapel seitlich wischen. Auch im Kalenderraster wechselt die Wischgeste beim Bearbeiten das Widget. Kurz antippen bearbeitet die gerade sichtbare Seite. „Im Stapel zuerst“ legt die Startseite des Stapels fest.
+5. Mit **+ Widget** eine ausgeblendete Karte separat hinzufügen. Unter **Optionen** gibt es Rückgängig und Vorlagen. **Speichern** übernimmt den Entwurf.
+
+Außerhalb des Bearbeitungsmodus gilt Folgendes. Im Stapel über die Überschrift wischen oder sie antippen. Im Monatsraster wechselt Wischen den Monat. Die Drei-Tage-Ansicht beginnt im aktuellen Monat mit heute, sonst am Monatsersten. „Nächste Schicht“ richtet sich immer nach dem heutigen Datum. Auf der Startseite erscheint die untere Leiste nach einer kurzen Scrollpause wieder.
+
+Das Layout gehört zum Sicherungsbereich „Design und Datenquellen“. Alte Sicherungen bleiben lesbar. Das separate Android-Widget für die Schnelleingabe bleibt unverändert.
 
 ## Formulare und Karten · 0.2.4
 
@@ -29,16 +43,6 @@ Unter „Wo arbeitest du?“ auf „Auf Karte wählen“ und danach „Karte öf
 ## Stundenlohn · 0.2.1
 
 Im Assistenten „Stundenlohn eingeben“ wählen. Persönlichen Bruttostundenlohn ohne Zuschläge und danach die Wochenstunden laut Vertrag eingeben. Die App schätzt den festen Monatslohn im vorhandenen Modell mit Stundenlohn × Wochenstunden × 152 ÷ 35. Ein gerundeter Stundenlohn kann kleine Abweichungen verursachen. Der direkte Monatsbetrag bleibt wählbar. Bei vorhandener Einrichtung unter Lohn → Festlohn aus Stundenlohn berechnen. Änderungen erst nach Bestätigung.
-
-## Startseite · 0.2.0
-
-Zum Aktualisieren über die vorhandene App installieren. Die bisherige Einrichtung bleibt im App-Speicher. Unter Info → Sicherung → Daten exportieren lässt sich vorher eine private Kopie anlegen.
-
-**Bearbeiten** öffnet den Entwurf. Eine Karte antippen, um Reihenfolge, Breite bei geeigneten Karten und Farbe anzupassen. Zum Stapeln eine Karte gedrückt halten, auf eine andere ziehen und „Stapel bilden“ wählen. Alternativ über „Stapeln mit …“ das Ziel auswählen. Über den Kartennamen lassen sich einzelne Seiten im Stapel verschieben, lösen oder ausblenden. „+ Karte“ holt ausgeblendete Elemente zurück. Die Vorschau zeigt die tatsächlichen Größen. Erst „Speichern“ übernimmt die Änderungen.
-
-Im Stapel über die Überschrift wischen oder sie antippen. Im Monatsraster wechselt Wischen den Monat. Die Drei-Tage-Ansicht beginnt im aktuellen Monat mit heute, sonst am Monatsersten. „Nächste Schicht“ richtet sich immer nach dem heutigen Datum. Auf der Startseite erscheint die untere Leiste nach einer kurzen Scrollpause wieder.
-
-Das Layout gehört zum Sicherungsbereich „Design und Datenquellen“. Alte Sicherungen bleiben lesbar. Das separate Android-Widget für die Schnelleingabe bleibt unverändert.
 
 ## Kurzstart für Kollegen und Kalender-Info · 0.1.15
 

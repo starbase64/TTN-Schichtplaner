@@ -1,5 +1,12 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.2.5
+
+- Übersicht, Menü und Info mit farbiger Markierung im Stil von TTN WorldView.
+- Karten direkt auf der Übersicht anpassen. Gedrückt halten fügt Widgets zum Stapel hinzu. Seitliches Wischen wechselt das sichtbare Widget auch beim Bearbeiten.
+- Einstellungen und Monats-CSV im Menü. Die Karte Heute zeigt die Schicht und öffnet die Schnelleingabe.
+- Bestehendes Layoutformat bleibt erhalten.
+
 ## 0.2.4
 
 - Flexibler Platz für Beschriftungen und Werkzeuge auf der Karte.
