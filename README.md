@@ -2,9 +2,85 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.1.10](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.2.3](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Aktualisieren und Sicherungen finden · 0.2.3
+
+**Von älteren Versionen wechseln** · Oben die APK laden und über die vorhandene App installieren. Vorher unter Info eine Sicherung anlegen. Bei abweichender Signatur die alte App behalten und zuerst die Herkunft der APK prüfen.
+
+**Ab 0.2.3** · Beim Öffnen prüft die App auch während der Ersteinrichtung die Versionsdatei auf GitHub. Eine zuvor abgeschaltete automatische Prüfung bleibt aus. Unter Info kann man jederzeit manuell prüfen. Die Einrichtung funktioniert auch offline. GitHub erhält bei den Abrufen die Verbindungsdaten.
+
+Bei einem Angebot „Herunterladen“ wählen und ggf. in Android die Installation für TTN Schichtplaner freigeben. Die App prüft Paketnamen, Version und Signatur und startet die Android-Installation. Eine Systemabfrage bitte bestätigen. Nach erfolgreichem Update versucht die App wieder zu öffnen. Falls Android das verhindert, die Benachrichtigung antippen oder die App selbst öffnen.
+
+**Sicherung importieren** · Beim ersten Schritt der Einrichtung oder unter Info → Sicherung auswählen. Die Liste zeigt lesbare, geprüfte Sicherungen mit Datum und Anzahl der Werte. Die App merkt sich ausgewählte Sicherungsdateien, soweit der Speicheranbieter dies unterstützt. Für ältere Dateien oder nach einer Neuinstallation einmal „Sicherungsordner auswählen“ verwenden. Einen eigenen Unterordner mit den JSON-Dateien freigeben. Unterordner werden nicht durchsucht. Alternativ „Datei wählen“ antippen. Die Auswahl der Bereiche prüfen und erst dann übernehmen. Sicherungen enthalten möglicherweise private Daten und sind unverschlüsselt.
+
+## Kartenstart · 0.2.2
+
+Unter „Wo arbeitest du?“ auf „Auf Karte wählen“ und danach „Karte öffnen“ tippen. Bei einem abgefangenen Kartenfehler kehrt die App zur Einrichtung zurück. „Fehler kopieren“ übernimmt Version, Schritt, Fehlerklasse und Codepositionen in die Zwischenablage. Alternativ „Später“ wählen und über „Orte“ fortfahren.
+
+## Stundenlohn · 0.2.1
+
+Im Assistenten „Stundenlohn eingeben“ wählen. Persönlichen Bruttostundenlohn ohne Zuschläge und danach die Wochenstunden laut Vertrag eingeben. Die App schätzt den festen Monatslohn im vorhandenen Modell mit Stundenlohn × Wochenstunden × 152 ÷ 35. Ein gerundeter Stundenlohn kann kleine Abweichungen verursachen. Der direkte Monatsbetrag bleibt wählbar. Bei vorhandener Einrichtung unter Lohn → Festlohn aus Stundenlohn berechnen. Änderungen erst nach Bestätigung.
+
+## Startseite · 0.2.0
+
+Zum Aktualisieren über die vorhandene App installieren. Die bisherige Einrichtung bleibt im App-Speicher. Unter Info → Sicherung → Daten exportieren lässt sich vorher eine private Kopie anlegen.
+
+**Bearbeiten** öffnet den Entwurf. Eine Karte antippen, um Reihenfolge, Breite bei geeigneten Karten und Farbe anzupassen. Zum Stapeln eine Karte gedrückt halten, auf eine andere ziehen und „Stapel bilden“ wählen. Alternativ über „Stapeln mit …“ das Ziel auswählen. Über den Kartennamen lassen sich einzelne Seiten im Stapel verschieben, lösen oder ausblenden. „+ Karte“ holt ausgeblendete Elemente zurück. Die Vorschau zeigt die tatsächlichen Größen. Erst „Speichern“ übernimmt die Änderungen.
+
+Im Stapel über die Überschrift wischen oder sie antippen. Im Monatsraster wechselt Wischen den Monat. Die Drei-Tage-Ansicht beginnt im aktuellen Monat mit heute, sonst am Monatsersten. „Nächste Schicht“ richtet sich immer nach dem heutigen Datum. Auf der Startseite erscheint die untere Leiste nach einer kurzen Scrollpause wieder.
+
+Das Layout gehört zum Sicherungsbereich „Design und Datenquellen“. Alte Sicherungen bleiben lesbar. Das separate Android-Widget für die Schnelleingabe bleibt unverändert.
+
+## Kurzstart für Kollegen und Kalender-Info · 0.1.15
+
+Beim ersten Start Schicht 1 bis 5 wählen oder eine Sicherung importieren. „Nur Kalender“ überspringt Lohn und Steuern. Die freiwillige Standortprüfung lässt sich später unter Orte einrichten. Ein vorhandener Geländeexport kann importiert werden. Persönliche Standorte und Schichtnummern sind nicht voreingestellt.
+
+Die Neuinstallation verwendet den Zehntagesrhythmus, NRW, das Festlohnmodell und die hinterlegten Schicht- und Mehrarbeitssätze mit 18 € Ecklohn (Stand 2026). Der Assistent fragt persönliche Wochenstunden und Festlohn ab. Arbeitsplatzzulagen sind nur bei individuell eingetragenen Stunden und Sätzen berücksichtigt. Die Wegeregel für Schulungen an freien Tagen ist auf höchstens zwei Zusatzstunden bei maximal acht Stunden insgesamt voreingestellt. Abweichungen unter Lohn prüfen. Individuelle Feiertagsausfälle, Bereitschaft und Sonderfälle werden im Kurzstart nicht pauschal angenommen.
+
+Der Assistent richtet die nächste Oktoberzahlung ein, ab November also die des Folgejahrs. Die Schätzung verwendet den bestätigten Satz, geplante reguläre Schichten Januar–Juni und vollen Anspruch. Für andere Grundlagen oder frühere Jahre **Lohn → Sonderzahlungen** öffnen. Design folgt zunächst dem System. Design und Datenquellen lassen sich unter Info ändern. Bestehende Installationen behalten ihre Einstellungen.
+
+Im Kalender öffnet **Info** neben der Überweisung die Einzelbeträge. Die Jahressonderzahlung wird brutto ausgewiesen und ist im Gesamtbrutto enthalten. Die Planansicht führt Abzüge einzeln auf. Bei einer importierten Abrechnung zeigt die App die Differenz zwischen Gesamtbrutto und gesetzlichem Netto als Summe. Die Jahressonderzahlung aus dem Beleg stammt aus den Lohnarten 6440 und 644J desselben Leistungsmonats. Bei fehlenden Einzelzeilen wird kein Betrag aus dem Plan als Belegwert ausgegeben. Wenn die Nettovorschau ausgeschaltet ist, bleibt der Kalender ohne Beträge.
+
+## Stahl NRW und Jahreszahlungen · 0.1.14
+
+Die neue Auswahl „Schicht 1“ bis „Schicht 5“ erhält deinen bisherigen Rhythmus. Eine bestehende Einrichtung bleibt beim Update im bisherigen Stundenmodell. Wähle unter **Lohn → Festlohn Stahl NRW einrichten** den festen Bruttomonatslohn und die vertragliche Wochenzeit. Der angezeigte Monat ist der Startmonat. Der persönliche Stundensatz P ergibt sich aus dem Monatslohn geteilt durch (Wochenstunden × 152 / 35). Der Ecklohn bleibt separat einstellbar. Für Zeiten und Urlaub gelten die spezifischen Hinweise dieses Abschnitts vor den älteren Versionsbeschreibungen.
+
+Unter **Lohn → Monatswerte und Verrechnung** kannst du den vollen Satz § 20, § 7.2, steuerlichen Grundlohn, Soll, unbezahlte Stunden, Nettoverrechnung, bestätigte 2160-Stunden und kumuliertes laufendes Steuerbrutto ergänzen. Ein vorliegender Beleg hat Vorrang. Beim Festlohn bleiben Urlaub und Krankheit im Grundbetrag enthalten. Nur der Aufschlag aus § 20 kommt hinzu. Ohne aktuelle Belegwerte schätzt die App den Aufschlag aus den letzten beiden verfügbaren Differenzen D minus P mit Gewichten 3 zu 1. Für Z nutzt sie bis zu sechs Differenzen Z minus P aus zwölf Vormonaten. Bei fehlendem Soll bleibt eine Kürzung offen. Die Schätzung kennt keinen automatischen Anspruch auf den betrieblichen Feiertagszuschlag.
+
+Unter **Lohn → Sonderzahlungen → Jahressonderzahlung** wählst du Jahr und Zahlmonat. Die freiwilligen Fragen zur IG Metall beziehen sich auf die betriebliche Stichtagsregel vom 11.07.2025 gemäß bereitgestellter Zusammenfassung des Sanierungstarifvertrags vom 01.12.2025, § 3 Nr. 5.1. Bei Unsicherheit kannst du den Vorschlag 100 % anpassen. Die Meldung beim Arbeitgeber ist eine Orientierung für die Abwicklung. Die App prüft keine Anspruchsberechtigung und speichert keine Antworten zur Mitgliedschaft. Änderungen gelten je Jahr. Ältere Dauereinstellungen gelten weiter, bis eine Auswahl für das betreffende Jahr vorliegt.
+
+Für die tarifliche Berechnung werden die anrechenbaren Verdienste und Stunden von Januar bis Juni ohne Mehrarbeit, der Anspruchsanteil und die vertragliche Wochenzeit benötigt. Unter 40 Stunden ist ein Vergleichsbetrag erforderlich. Alternativ sind ein Festbetrag, ein manueller Bezugsbetrag oder bei Festlohn eine Näherung aus dem Schichtplan mit vollem Anspruch möglich. Die Planschätzung nutzt die im ausgewählten Monat eingestellten Sätze. Weitere Zahlungen wie Urlaubsgeld behalten die jährliche Wiederholung.
+
+**Belege und Diagnose** – Die Überweisung eines importierten Hauptbelegs erscheint bei aktivierter Nettoanzeige im Kalender. Unter Lohn stehen Beleg, Verrechnung, sonstiger Nettosaldo und Planrechnung getrennt. „Abrechnung erfassen“ erfasst einen Monatskopf manuell. Strukturierte Sicherungen können zusätzlich ausgewählte Buchungszeilen pro Abrechnungsmonat enthalten. Erneuter Import ersetzt den gewählten Monatsbestand und addiert ihn nicht erneut. Die Detailansicht saldiert nach Leistungsmonat. OCR liefert weiterhin Vorschläge. Eine automatische Vollrekonstruktion beliebiger R-PDFs ist nicht enthalten. Die erste Vorschau beim Öffnen des aktuellen Monats mit Lohndaten vor einem Belegimport wird lokal festgehalten. Bei späterem Erststart ist das keine rückwirkende Prognose zum Monatsersten.
+
+**Grenzen** – Die Vorschau verwendet den BMF-Rechenstand 2026 auch außerhalb dieses Jahres. Für Sonderzahlungen bleiben die Hochrechnung des Steuerbruttos und die Beitragsgrenzen geschätzt. Regelmäßige Schichten folgen dem 06/14/22-Uhr-Raster in Europe/Berlin einschließlich Sommerzeitwechsel. Individuelle Pausen und beliebige Istintervalle werden noch nicht vollständig in die Vergütung übernommen. Kurzarbeit, Rufbereitschaft, besondere Zeitkonten und weitere lokale Ausnahmen erfordern gesonderte Prüfung. Keine persönlichen Belege oder Signierschlüssel in das öffentliche Projekt übernehmen.
+
+## Live-Karten unter Orte · 0.1.13
+
+Öffne **Orte** und erlaube den genauen Standort. Die beiden Karten zeigen denselben blauen Standortpunkt mit Genauigkeitskreis. Die grüne Fläche entspricht dem ausgewählten Arbeitsort, der violette Kreis dem 100-Meter-Bereich um Zuhause. Im Modus **Übersicht** passen Ort und Standort gemeinsam ins Bild. **Gelände** oder **Zuhause** zeigt den gespeicherten Bereich im Detail. **Bei mir** zeigt die unmittelbare Umgebung deiner Position. In einer Detailansicht kann der andere Ort außerhalb des Bildes liegen.
+
+**Innerhalb** bedeutet, dass auch der Genauigkeitskreis in die Fläche passt und die gemeldete Genauigkeit höchstens 150 m beträgt. **Außerhalb** bedeutet, dass der gesamte Kreis außerhalb liegt. An der Grenze kann **Unsicher** erscheinen. Die Meterangabe misst die Entfernung zum nächsten Rand, auch an Aussparungen. Die Kopfzeile berücksichtigt alle Arbeitsorte und den Ausschlussbereich Zuhause. Eine positive Live-Messung löst keine Zeitbuchung aus.
+
+Die Vorschau fragt zwölf Sekunden nach Abschluss einer Messung erneut ab und blendet über 45 Sekunden alte Positionen aus. Unter **Pausieren** oder beim Verlassen von Orte endet die Vorschau. Die Hintergrundprüfung läuft unabhängig nach ihrer eigenen Einstellung. Bei aktiver Diagnose erscheinen Vorschauen als „Orte live“ im CSV.
+
+Die lokale Ansicht zeichnet die Flächen auf einem Raster. **Straßenkarte** aktiviert nach Zustimmung für beide Ansichten OpenStreetMap. Dabei gehen angeforderte Kartenausschnitte und die IP-Adresse an den Kartenanbieter. Die Auswahl bleibt auf dem Gerät erhalten. **Karte aus** wechselt zum Raster.
+
+## Kalender und Sonderzahlungen · 0.1.12
+
+Wische im Kalender nach links zum Folgemonat und nach rechts zum Vormonat. „Heute“ führt zum aktuellen Monat. Über „Monat wählen“ kannst du direkt zu einem Datum springen.
+
+Weitere Sonderzahlungen lassen sich unter Lohn einrichten. Öffne bei bestehender Einrichtung „Lohn → Sonderzahlungen“. Wähle Jahressonderzahlung, Urlaubsgeld oder eine weitere Zahlung. Bestimme monatlich wiederkehrende Zulagen separat. Urlaubsgeld und weitere Zahlungen gelten jeweils einmal im ausgewählten Monat ab dem Startjahr und wiederholt sich jährlich. Für diese zwei Zahlungen ersetzt eine neue Einstellung auch frühere Planannahmen. Bei jährlichem Urlaubsgeld prüfe, ob dieselbe Leistung bereits im Stundensatz der Urlaubszulage enthalten ist.
+
+Gib den festen Bruttobetrag oder den Prozentsatz und den zu 100 % gehörenden Bruttobetrag ein. Ohne Bezugsbetrag bleibt der Eintrag offen. Die Zahlung verändert keine Arbeitsstunden. Die Abschätzung nutzt die Berechnung sonstiger Bezüge im BMF-Programmablaufplan 2026 mit zwölf gleichen laufenden Monatsverdiensten und berücksichtigt frühere konfigurierte Zahlungen. Für Beitragsgrenzen wird ein durchgehendes Arbeitsverhältnis ab Januar mit gleichbleibendem laufendem Monatsverdienst angenommen. Vorjahreszuordnung, unterjährige Wechsel, Rückrechnungen und schwankende Verdienste können zu Abweichungen führen. In der Sicherung gehören die Einstellungen zu Lohn und Zulagen.
+
+## Schulungen und Wegestunden · 0.1.11
+
+Unter **Lohn → Schulung am freien Tag** kann eine betriebliche Regel aktiviert werden. Sie gilt auch für bereits eingetragene Schulungen. Die Grundeinstellung ist aus. Bei der anteiligen Variante bezahlt die App bis zu zwei zusätzliche Stunden und begrenzt die Summe auf acht Stunden. Die zweite Variante berücksichtigt zwei volle Wegestunden ausschließlich bei höchstens sechs Stunden Schulung. Maßgeblich ist der persönliche Stundenlohn. Die Zeitnachweise enthalten nur die Schulungsdauer. Im Lohn erscheint die Wegvergütung separat.
+
+Im Widget funktioniert beispielsweise „Morgen habe ich eine Schulung von 8 bis 14 Uhr“. Die Zeitspanne zählt als bezahlte Dauer ohne Pausenabzug. Möglich sind 15 Minuten bis acht Stunden am selben Kalendertag. Bei expliziter Angabe „mit zwei Wegestunden“ gilt bei deaktivierter Automatik für diesen Termin die anteilige Variante. Prüfe das Datum, die vergüteten Minuten und den bisherigen Plan vor dem Speichern. Die automatische Regel setzt einen vorher freien Tag voraus. Nach Bestätigung über den Kalender ersetzt die erfasste Dauer die geplante Schulungszeit. Für mehrere Schulungsabschnitte am selben Tag gilt die Wegeregel einmal auf die summierte Dauer.
 
 ## Standortdiagnose · 0.1.10
 
@@ -99,7 +175,7 @@ Unter dem Monat stehen Rückfragen und der Tagesstatus. Beim Monats-CSV-Export e
 
 ## Rhythmus
 
-Die Vorgabe für Gruppe 2 ist zweimal Früh, zweimal Spät, zweimal Nacht und vier freie Tage. Die fünf Gruppen sind um zwei Tage versetzt. Am 1. September 2026 beginnt für Gruppe 2 die erste Spätschicht.
+Die Vorgabe für Schicht 2 ist zweimal Früh, zweimal Spät, zweimal Nacht und vier freie Tage. Die fünf Gruppen sind um zwei Tage versetzt. Am 1. September 2026 beginnt für Schicht 2 die erste Spätschicht.
 
 Unter **Eigenen Rhythmus anlegen** einen Namen und ein Referenzdatum wählen, dann die Tage der Reihe nach antippen. Die Folge wiederholt sich in beide Richtungen. Bis zu zehn eigene Folgen lassen sich speichern, bearbeiten, aktivieren und löschen. Es gilt jeweils ein Rhythmus für den ganzen Kalender. Tagesänderungen und manuelle Entscheidungen bleiben bestehen. Die Standortprüfung verwendet denselben Plan wie der Kalender.
 
@@ -109,13 +185,13 @@ Unter **Lohn → Nettovorschau einrichten** die Angaben der Abrechnung übernehm
 
 Die Berechnung verwendet für alle Monate den [Programmablaufplan des BMF 2026](https://www.bmf-steuerrechner.de/interface/pseudocodes.xhtml) für laufenden Arbeitslohn und reguläre gesetzliche Sozialversicherung. Steuerklasse, Faktor IV, Kirchensteuersatz, Kinderfreibeträge, Freibetrag und Hinzurechnung nach ELStAM eintragen. Für die Pflegeversicherung zählen Elternstatus, berücksichtigungsfähige Kinder unter 25 und Beschäftigung in Sachsen separat. Bei der Krankenkasse den vollen Zusatzbeitrag angeben. Beispielwert 2,9 %. Nettoabzüge und Nettozahlungen ändern nur die Auszahlung.
 
-Die optionale Schätzung für [begünstigte Zuschläge](https://www.gesetze-im-internet.de/estg/__3b.html) rechnet mit den acht Planstunden, dem Stundenlohn als Grundlohn, NRW-Feiertagen und getrennten Grenzen für Steuer und [Sozialversicherung](https://www.gesetze-im-internet.de/svev/__1.html). Zuschläge für Spät- und Nachtarbeit werden nur innerhalb der Nachtzeiten berücksichtigt, Samstagszuschläge bleiben regulär abgabenpflichtig. Tatsächliche Arbeitszeiten und die Abrechnung des Betriebs können abweichen. Andere Steuerjahre, Mini- und Midijobs, private Krankenversicherung, Altersentlastung, Sonderzahlungen und zeitversetzt abgerechnete Zulagen sind nicht gesondert modelliert.
+Die optionale Schätzung für [begünstigte Zuschläge](https://www.gesetze-im-internet.de/estg/__3b.html) rechnet mit den acht Planstunden, dem Stundenlohn als Grundlohn, NRW-Feiertagen und getrennten Grenzen für Steuer und [Sozialversicherung](https://www.gesetze-im-internet.de/svev/__1.html). Zuschläge für Spät- und Nachtarbeit werden nur innerhalb der Nachtzeiten berücksichtigt, Samstagszuschläge bleiben regulär abgabenpflichtig. Tatsächliche Arbeitszeiten und die Abrechnung des Betriebs können abweichen. Andere Steuerjahre, Mini- und Midijobs, private Krankenversicherung, Altersentlastung und zeitversetzt abgerechnete Zulagen sind nicht gesondert modelliert.
 
 ## Lohn
 
 Zuerst den Beispielwert für den persönlichen Stundenlohn ändern. Den tariflichen Ecklohn separat einstellen. Über die Untermenüs lassen sich Urlaubszulage, Lärm, Temperatur, eigene Zulage, Schicht-, Wochenend-, Feiertags- und Mehrarbeitszuschläge ändern. Die Vorgaben sind Modellwerte. Basiswerte gelten für alle Monate. Datierte Änderungen haben ab ihrem Startmonat Vorrang.
 
-Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden, Sonderzahlungen und Rückrechnungen sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
+Das Planbrutto geht von acht Stunden je Schicht aus. Es berücksichtigt geplante Tage und zugeordnete Zusatzschichten. Bei AZK entfallen acht Stunden zusätzlicher Grundlohn, die Mehrarbeitszuschläge bleiben bestehen. Der Zuschlag bei ausgezahlter Mehrarbeit ist anfangs ausgeschaltet. Ungeklärte Extras, kurze Wechsel, Wegestunden bei telefonischem Abruf und Rückrechnungen sind nicht eingerechnet. Krankheit und Schulung sind vereinfacht angesetzt. Das Ergebnis ist eine unverbindliche Vorschau.
 
 ## Orte
 
@@ -137,7 +213,7 @@ Unter **Arbeitsort** kannst du freiwillig dein Zuhause als Ausschlussbereich spe
 
 ## Info und Datenschutz
 
-Unter Info stehen Systemdesign, Pearl und Obsidian, die Updateprüfung und das Löschen der lokalen Daten zur Verfügung. Beim Start fragt die App nach frühestens 24 Stunden seit der letzten erfolgreichen Prüfung eine kleine Versionsdatei von GitHub ab. Die Prüfung lässt sich deaktivieren. Installation nach Bestätigung über Android.
+Unter Info stehen Systemdesign, Pearl und Obsidian, die Updateprüfung und das Löschen der lokalen Daten zur Verfügung. Bei jedem Öffnen fragt die App standardmäßig eine kleine Versionsdatei von GitHub ab. Die Prüfung lässt sich deaktivieren. Installation nach Bestätigung über Android.
 
 Die Standorterkennung ist anfangs aus. Lokal gespeichert werden Arbeitsorte, Radius, Lohnparameter, Schichtpläne, Korrekturen, Zeitfelder, erster und letzter Treffer pro Schicht sowie der letzte Prüfstatus. Kein GPS-Streckenprotokoll. Kein Zugriff auf ATOSS. Die Kartenansicht lädt bei Benutzung Kartenkacheln von [OpenStreetMap](https://www.openstreetmap.org/copyright) oder Luftbilder von Geobasis NRW und speichert sie zeitweise im Cache. Der Kartenanbieter erhält dadurch den angezeigten Ausschnitt und Verbindungsdaten. Adresssuchen können Anfragen an den Geocoderdienst auslösen. Android-Standortdienste können eigene Netzwerkdienste verwenden. An GitHub gehen bei Updateabrufen Verbindungsdaten, keine Arbeitsorte, Löhne oder Schichtpläne. Exportierte Dateien bleiben nach dem Löschen der App-Daten erhalten.
 

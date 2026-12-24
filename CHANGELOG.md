@@ -1,5 +1,62 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.2.3
+
+- Updateprüfung bei jedem Öffnen, auch im Einrichtungsassistenten.
+- Download in der App, Versions- und Signaturvergleich, Installation über Android und anschließender Startversuch.
+- Importliste mit geprüften Sicherungen aus bekannten Dateien und einem freigegebenen Ordner. Einzelne Dateien bleiben auswählbar.
+
+## 0.2.2
+
+- Kartenstart nach dem Aufbau der Ansicht, vereinfachte Aufteilung der Werkzeuge und Abbruch ausstehender Kartenabrufe beim Schließen.
+- Kopierbarer Fehlerhinweis bei abgefangenen Start- und Zeichenfehlern. Gespeicherte Orte bleiben bei Abbruch unverändert.
+
+## 0.2.1
+
+- Stundenlohn und Wochenstunden als Eingabe im Kollegen-Assistenten und unter Lohn. Direkte Monatslohneingabe bleibt möglich.
+
+## 0.2.0
+
+- Acht Karten, zwei Vorlagen, drei Farbstile, Vorschau und Rückgängig im Editor.
+- Stapel über Ziehen oder Menü bilden und per Wischen oder Antippen wechseln.
+- Monatskalender und Drei-Tage-Ansicht im Standardstapel. Automatisch einblendende Navigation.
+- Neues optionales Layout in der Sicherung. Paketname und Signatur bleiben erhalten.
+
+## 0.1.15
+
+- Kurze Einrichtung mit Schicht 1 bis 5 und gemeinsamen NRW-Vorgaben für neue Installationen.
+- Wahlweise nur Kalender, persönliche Lohnvorschau und freiwillige Standortprüfung.
+- Info neben dem Überweisungsbetrag mit Aufschlüsselung von Brutto, Abzügen und Verrechnungen.
+- Oktoberzahlung getrennt sichtbar, Belegwerte und Prognosen getrennt ausgewiesen.
+
+## 0.1.14
+
+- Schicht 1 bis 5 im Assistenten und im Kalender.
+- Neues Festlohnmodell mit getrennten Stundensätzen, Urlaub und Krankheit, Zeitwechsel und bestätigten Feiertagsstunden.
+- Geführte Jahressonderzahlung je Jahr mit optionalen Fragen zur Stichtagsregel und anpassbarem Vorschlag.
+- Abrechnungswerte, Rückrechnungen, Plan und Auszahlung getrennt. ATOSS-Zuordnung für 25 SAP-Gruppen.
+- Laufende und einmalige Beiträge getrennt gerundet. Berechnungsstand 2026.
+
+## 0.1.13
+
+- Zwei Live-Karten unter Orte zeigen Arbeitsgelände und Zuhause mit derselben Messung.
+- Übersicht, Nahansicht, Abstand zum Rand, Genauigkeitskreis und Wechsel des Arbeitsortes ergänzt.
+- Die Vorschau berücksichtigt Aussparungen und den Ausschlussbereich Zuhause. Messungen erscheinen bei aktiver Diagnose als „Orte live“ ohne Buchung.
+- Optionaler Straßenhintergrund mit OpenStreetMap nach Zustimmung.
+
+## 0.1.12
+
+- Im Kalender mit horizontalen Wischgesten wechseln, über „Heute“ zurückspringen oder einen Monat auswählen.
+- Jahressonderzahlung, Urlaubsgeld und eine weitere jährliche Zahlung im Assistenten und unter Lohn einrichten.
+- Festbetrag oder Prozent mit separatem Bezugsbetrag, Auszahlungsmonat und Startjahr speichern. Offene Beträge bleiben aus der Prognose.
+- Brutto, Nettoschätzung und Sicherung um Sonderzahlungen ergänzt.
+
+## 0.1.11
+
+- Schulungen mit Beginn und Ende über das Widget eintragen.
+- Optionale Wegestunden für Schulungen an freien Tagen mit acht Stunden Obergrenze.
+- Getrennte Anzeige von Schulungsdauer und Wegvergütung. Neue Einstellungen und Zeiten in der Sicherung.
+
 ## 0.1.10
 
 - Lokale Standortdiagnose mit Aufrufzeiten, Messalter, geschätzter Genauigkeit, Lage, Trefferfeldern und übersprungenen Prüfungen.
