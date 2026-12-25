@@ -2,9 +2,19 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.5.2](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.5.3](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## 0.5.3 · Build 37 · 25.12.2026
+
+- Sprache und Texteingabe erkennen freie Zeiträume und Schichtblöcke. Beispiele stehen unter ⓘ bei der Eingabe.
+- „Vom 28. bis 31. habe ich frei“ umfasst beide Grenztage. Ohne Monat gilt der laufende oder der nächste passende Monat. Bei Monatswechsel beide Monate nennen. Bis zu 62 Kalendertage pro Zeitraum.
+- „Beim nächsten Block habe ich die Früh- und die Spätschichten frei“ setzt nur passende geplante Schichten auf Frei. „Beim nächsten Block arbeite ich nur die Nachtschichten“ behält die Nächte und stellt andere reguläre Schichten frei.
+- Ein Block folgt dem eingerichteten Rhythmus zwischen freien Tagen. Auch der letzte, laufende und übernächste Block sind möglich.
+- Vorschau mit Datum und Schicht prüfen. Frei ohne Kontobuchung. Bestehende Abwesenheiten und erfasste Einsätze bleiben erhalten. Bei Feiertagen die Vergütung vor dem gemeinsamen Speichern wählen. Schichtwecker werden neu geplant.
+- Keine Änderung am Sicherungsformat.
+- Kalenderansicht auf der Startseite korrigiert, damit die unteren Rundungen der Tagesfelder sichtbar bleiben.
 
 ## 0.5.2 · Build 36 · 25.12.2026
 
