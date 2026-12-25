@@ -1,5 +1,13 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.3.2
+
+- Zehn unabhängig wählbare Schicht- und Ereignisfarben mit Vorschau im Assistenten und unter Schichtrhythmus.
+- Vorschau des persönlichen Zehn-Tage-Ausschnitts, Farbvorschläge, Regler, Hex-Code und Zurücksetzen.
+- Farbige Wochen- und Monatsansicht mit Kürzeln sowie farbliche Kennzeichnung in den Schichtkarten.
+- Speicherung im Design-Backup. Die Lohnberechnung und der Schichtplan bleiben unverändert.
+- Automatisierte Modelltests und Signaturprüfung. Ein Gerätetest steht noch aus.
+
 ## 0.3.1
 
 - Frei wählbare Akzentfarbe mit sieben Vorlagen, drei Reglern und Hex-Eingabe.

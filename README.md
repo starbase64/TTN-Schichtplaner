@@ -2,9 +2,21 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.3.1](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.3.2](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Schichtfarben · 0.3.2
+
+Nach der Schichtauswahl zeigt der Assistent die nächsten zehn Tage des Rhythmus ab heute. Einzelne Abweichungen wie Urlaub bleiben in der Kalenderansicht sichtbar. **OK** übernimmt die angezeigte Zuordnung. Für eine spätere Änderung öffne **Menü → Schichtrhythmus → Schichtfarben**. Ein Neustart der Einrichtung ist dafür nicht nötig.
+
+1. **Bearbeiten** antippen und die gewünschte Schicht auswählen.
+2. Farbvorschlag wählen, Farbton, Sättigung und Helligkeit einstellen oder den Hex-Code antippen. Der Streifen zeigt die Originalfarbe, das Beispiel darüber die lesbare Kalenderdarstellung.
+3. **Übernehmen** drücken, bei Bedarf weitere Farben ändern und mit **Speichern** bestätigen. **Abbrechen** verwirft den Entwurf. **Standard** setzt eine Farbe zurück, **Alle Standardfarben** die gesamte Auswahl.
+
+Früh-, Spät- und Nachtschicht, Frei, Urlaub, Krank, Schulung, Mehrarbeit, Schichttausch und unbezahlter hoher Feiertag haben eigene Farben. Die Wochen- und Monatsansicht markieren erfasste Schulungen mit L, Mehrarbeit mit M und die gemeinsame Kategorie Schichttausch / regulär mit T. Bei M und T bleibt das Plankürzel vor dem Punkt stehen. Bei mehreren Zuordnungen hat Schulung Vorrang vor Mehrarbeit und dann Tausch. Die Tagesdetails zeigen die einzelnen Einträge.
+
+Schichtfarben gelten unabhängig von der Akzentfarbe für alle Rhythmen und beide Designs. Das Backup enthält sie unter **Design und Datenquellen**.
 
 ## Akzentfarbe und Kacheln · 0.3.1
 
