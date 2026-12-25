@@ -1,5 +1,13 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.3.1
+
+- Frei wählbare Akzentfarbe mit sieben Vorlagen, drei Reglern und Hex-Eingabe.
+- Live-Vorschau auf der eigenen Übersicht mit Speichern, Abbrechen und Rückkehr zur Standardfarbe.
+- Akzentfarbe im Backup und automatische Kontrastanpassung für beide Designs.
+- Kacheln mit Piktogrammen für Menü, Design und Einrichtung sowie die Auswahl von Schicht 1 bis 5.
+- Modelltests für Farbe, Kontrast, Sicherungen und Updatefilter. Gerätetest steht aus.
+
 ## 0.3.0
 
 - Seitlich verschiebbare Navigation mit zentrierter Auswahl und eigenem Monatskalender.

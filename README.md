@@ -2,9 +2,17 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.3.0](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.3.1](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## Akzentfarbe und Kacheln · 0.3.1
+
+Unter **Menü → Akzentfarbe** oder **Info → Akzentfarbe** öffnet sich die eigene Übersicht mit Farbreglern. Wähle eine der sieben Farben oder verschiebe Farbton, Sättigung und Helligkeit. Ein Tipp auf den Farbcode öffnet die Eingabe für einen eigenen Wert wie `#2368ED`. Die Vorschau zeigt die Änderungen sofort. Die angezeigten Karten sind währenddessen zur Ansicht gesperrt.
+
+**Speichern** übernimmt die Auswahl, **Abbrechen** verwirft sie. Für die ursprüngliche Farbe auf **Standard** und dann **Speichern** tippen. Die Auswahl gilt für Pearl, Obsidian und den Systemmodus. Die App passt die Helligkeit für den Kontrast an. Schichtfarben und Warnungen behalten ihre Bedeutung. Die Sicherung enthält die Akzentfarbe unter **Design und Datenquellen**.
+
+Im Menü und unter Info führen Kacheln mit Symbolen und kurzen Beschreibungen zu den Einstellungen. Auch die Schichtauswahl im Einrichtungsassistenten zeigt Kacheln. Bei großer Schrift oder schmalem Bildschirm werden weniger Spalten angezeigt.
 
 ## Übersicht und Widget-Stapel · 0.3.0
 
