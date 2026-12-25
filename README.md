@@ -2,9 +2,16 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.5.3](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.5.5](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## 0.5.5 · Build 39 · 25.12.2026
+
+- Beim Tippen auf **Nach Updates suchen** bleibt die Info-Seite an ihrer Position. Nur die Bedienelemente der Updatesuche ändern sich. Auch beim Umschalten der automatischen Prüfung bleiben die Kacheln an ihrem Platz.
+- Die manuelle Suche zeigt die gefundene und installierte Version oder einen Fehlerhinweis. Sie vergleicht zwei GitHub-Abrufwege und verwendet den höheren Build. Die automatische Suche nutzt bei Abruffehlern ebenfalls den zweiten Weg.
+- Bei Downloadfehlern oder unpassenden Paketen versucht die App die zweite Adresse. Paketname, Version und Signatur werden vor der Installation geprüft.
+- Eine Pergamentrolle kennzeichnet den Bereich **Dokumente** in der unteren Leiste und im Menü.
 
 ## 0.5.3 · Build 37 · 25.12.2026
 

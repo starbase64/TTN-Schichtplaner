@@ -1,5 +1,12 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.5.5 · Build 39 · 25.12.2026
+
+- Beim Tippen auf **Nach Updates suchen** bleibt die Info-Seite an ihrer Position. Nur die Bedienelemente der Updatesuche ändern sich. Auch beim Umschalten der automatischen Prüfung bleiben die Kacheln an ihrem Platz.
+- Die manuelle Suche zeigt die gefundene und installierte Version oder einen Fehlerhinweis. Sie vergleicht zwei GitHub-Abrufwege und verwendet den höheren Build. Die automatische Suche nutzt bei Abruffehlern ebenfalls den zweiten Weg.
+- Bei Downloadfehlern oder unpassenden Paketen versucht die App die zweite Adresse. Paketname, Version und Signatur werden vor der Installation geprüft.
+- Eine Pergamentrolle kennzeichnet den Bereich **Dokumente** in der unteren Leiste und im Menü.
+
 ## 0.5.3 · Build 37 · 25.12.2026
 
 - Sprache und Texteingabe erkennen freie Zeiträume und Schichtblöcke. Beispiele stehen unter ⓘ bei der Eingabe.
