@@ -2,9 +2,15 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.5.6](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.5.8](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## 0.5.8 · Build 42 · 25.12.2026
+
+- Die untere Leiste berücksichtigt beim Messen die Randabstände. Das behebt einen Darstellungsfehler, der die rechten Reiter ab „Dokumente“ abschneiden konnte.
+- Die Pergamentrolle wird direkt über der Beschriftung „Dokumente“ gezeichnet.
+- **Kalender auf der Übersicht** · Wische auf der Monatsüberschrift zwischen den Ansichten im Stapel. Auf den Einträgen blätterst du nach links vor und nach rechts zurück, je nach Ansicht um sieben Tage, drei Tage oder einen Monat. „Heute“ führt zum aktuellen Zeitraum zurück. Im Bearbeitungsmodus wechselt die gesamte Karte den Stapelinhalt.
 
 ## 0.5.6 · Build 40 · 25.12.2026
 

@@ -1,5 +1,11 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.5.8 · Build 42 · 25.12.2026
+
+- Die untere Leiste berücksichtigt beim Messen die Randabstände. Das behebt einen Darstellungsfehler, der die rechten Reiter ab „Dokumente“ abschneiden konnte.
+- Die Pergamentrolle wird direkt über der Beschriftung „Dokumente“ gezeichnet.
+- **Kalender auf der Übersicht** · Wische auf der Monatsüberschrift zwischen den Ansichten im Stapel. Auf den Einträgen blätterst du nach links vor und nach rechts zurück, je nach Ansicht um sieben Tage, drei Tage oder einen Monat. „Heute“ führt zum aktuellen Zeitraum zurück. Im Bearbeitungsmodus wechselt die gesamte Karte den Stapelinhalt.
+
 ## 0.5.6 · Build 40 · 25.12.2026
 
 - Der Reiter **Dokumente** in der unteren Menüleiste zeigt die Pergamentrolle in einem eigenen Bildfeld über der Beschriftung. Die gesamte Fläche bleibt antippbar. Die Dokumentenkachel im Menü verwendet dasselbe Symbol.
