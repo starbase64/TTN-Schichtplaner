@@ -1,5 +1,15 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.5.2 · Build 36 · 25.12.2026
+
+- **Backup erstellen** unter Info → Sicherung → Vollständiges Backup erstellen. Alle sieben Datenbereiche sind enthalten. Originaldokumente, GPS-Protokolle, verknüpfte Konten und Android-Freigaben bleiben ausgenommen. Der Dateiname enthält App-Name, Datum und Uhrzeit. Der Speicherort ist `TTN_Apps/TTN_Schichtplaner` im internen Speicher.
+- **Verschlüsselung** ist vorausgewählt und kann abgeschaltet werden. Bei Passwortverlust ist die verschlüsselte Sicherung unwiederbringlich verloren. Wer Zugriff auf eine unverschlüsselte Datei hat, kann auch Lohn-, Krankheits- und Standortdaten lesen.
+- **Import** über „Öffnen mit“ oder „Teilen“ bei JSON-Dateien. Falls der Dateimanager den Schichtplaner nicht anbietet, unter Info → Sicherung → Sicherung importieren die Datei auswählen.
+- **Vergleich** vor dem Import. Beim intelligenten Zusammenführen bleiben bestehende Einträge bei Konflikten erhalten, solange du keinen Haken setzt. „Nur neue Daten“ schützt vorhandene Tages- und Beleggruppen. „Nur bisher fehlende Historie“ lässt Einstellungen und zukünftige Kalendertage aus.
+- **Überschreiben** kann zusammengehörige Tages- und Ortsangaben ersetzen. „Bereiche vollständig ersetzen“ entfernt auch lokale Werte, die in den ausgewählten, mitgelieferten Bereichen fehlen. Prüfe die Vorschau und sichere deine Daten vorher separat.
+- **Import rückgängig machen** unter Info → Sicherung. Die letzten fünf lokalen Sicherungen vor Importen sind gerätegebunden. Sie gehen bei einer Deinstallation verloren. Nach der Wiederherstellung Kalenderabgleich und Standortprüfung kontrollieren.
+- **Kompatibilität** mit verschlüsselten und unverschlüsselten Sicherungen der Formate 1 und 2. Neue Backups nutzen Format 2 mit App-Version, Build, Erstellungszeit und Anzahl der Werte. Ältere App-Versionen können Format 2 nicht lesen.
+
 ## 0.5.0 · Build 34 · 25.12.2026
 
 - **Statistik** neben Lohn oder über das Menü öffnen. Nach rechts zum Vorjahr und nach links zum neueren Jahr wischen. Jahresauswahl, Monatsverdienst, gesetzliches Netto, Überweisung, Rentenpunkt, Krankheit, Abzüge, Kalender und Konten.
