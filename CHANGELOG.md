@@ -1,5 +1,9 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.5.6 · Build 40 · 25.12.2026
+
+- Der Reiter **Dokumente** in der unteren Menüleiste zeigt die Pergamentrolle in einem eigenen Bildfeld über der Beschriftung. Die gesamte Fläche bleibt antippbar. Die Dokumentenkachel im Menü verwendet dasselbe Symbol.
+
 ## 0.5.5 · Build 39 · 25.12.2026
 
 - Beim Tippen auf **Nach Updates suchen** bleibt die Info-Seite an ihrer Position. Nur die Bedienelemente der Updatesuche ändern sich. Auch beim Umschalten der automatischen Prüfung bleiben die Kacheln an ihrem Platz.
