@@ -2,13 +2,21 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.2.5](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.3.0](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
 
-## Übersicht und Widget-Stapel · 0.2.5
+## Übersicht und Widget-Stapel · 0.3.0
 
-Die untere Leiste zeigt Übersicht, Menü und Info. Unter **Menü** liegen Tagesstatus, Schnelleingabe, Dokumente, Monats-CSV sowie die Einstellungen für Schichtrhythmus, Lohn, Wecker, Orte und Datenquellen. **Info** enthält unter anderem Backup, Design und Updates. Die bisherige Schnellzugriffskarte zeigt jetzt die heutige Schicht. Antippen öffnet die Schnelleingabe.
+Die untere Leiste lässt sich seitlich verschieben. Ein Tipp auf einen Bereich zentriert ihn. Das Menü links neben der Übersicht bündelt die Einstellungen. Rechts öffnet der Kalender den ganzen Monat.
+
+Die neue Vorlage zeigt den geplanten Schichtfortschritt, einen Stapel mit Woche, drei Tagen und Monat, die optionale Auszahlung mit Info, Wecker, letzten Standortstatus und Schnelleingabe. Die Zeit bezieht sich auf den Plan. Bei einer laufenden Nachtschicht bleibt der Vortag bis 06 Uhr maßgeblich. Die Standortkarte zeigt den letzten Prüfzeitpunkt.
+
+**Vorhandenes Layout behalten oder wechseln** — Ein gespeichertes Layout hat Vorrang. Unter **Bearbeiten → Optionen → Vorlage · Übersicht 0.3** lässt sich die neue Anordnung ausprobieren. Abbrechen verwirft den Entwurf. Wer die bisherige individuelle Anordnung später wiederherstellen möchte, kann sie vor dem Speichern über Info sichern.
+
+Ein Tipp auf einen Tag öffnet die Schichtauswahl. Erst nach Bestätigung wird gespeichert. Schulung, Mehrarbeit und Tausch führen zur weiteren Eingabe. Mehrarbeit wird ab Schichtbeginn erfasst. Über **Tagesdetails und Korrekturen** oder langes Drücken im Kalender bleiben die bisherigen Funktionen erreichbar. Im Monatsraster wechselt Wischen den Monat, am Titel den Stapel. Das Mikrofon öffnet die Spracheingabe.
+
+Unter **Menü** liegen Tagesstatus, Schnelleingabe, Dokumente, Monats-CSV sowie die Einstellungen für Schichtrhythmus, Lohn, Wecker, Orte und Datenquellen. **Info** enthält unter anderem Backup, Design und Updates. Die bisherige Schnellzugriffskarte zeigt jetzt die heutige Schicht. Antippen öffnet die Schnelleingabe.
 
 1. Oben auf **Bearbeiten** tippen. Die Übersicht bleibt sichtbar.
 2. Eine Karte kurz antippen, um Farbe, Position oder bei geeigneten Karten die Breite zu ändern.

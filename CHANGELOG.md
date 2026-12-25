@@ -1,5 +1,14 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.3.0
+
+- Seitlich verschiebbare Navigation mit zentrierter Auswahl und eigenem Monatskalender.
+- Neue Vorlage für Pearl und Obsidian mit Schichtfortschritt, Wochenansicht, Stapeln und direkter Spracheingabe.
+- Tagesauswahl mit neun Aktionen und Zugriff auf die bisherigen Korrekturen.
+- Balken für die Aufschlüsselung des Bruttos im Info-Dialog der Auszahlung.
+- Gespeicherte Layouts bleiben aktiv. Wechsel unter Bearbeiten → Optionen → Vorlage · Übersicht 0.3.
+- Automatisierte Modelltests und Signaturprüfung. Ein Gerätetest steht noch aus.
+
 ## 0.2.5
 
 - Übersicht, Menü und Info mit farbiger Markierung im Stil von TTN WorldView.
