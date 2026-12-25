@@ -2,9 +2,19 @@
 
 [Änderungsprotokoll](CHANGELOG.md)
 
-[Android-App herunterladen · 0.3.2](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
+[Android-App herunterladen · 0.5.0](https://github.com/starbase64/TTN-Schichtplaner/raw/refs/heads/main/TTN-Schichtplaner.apk)
 
 Testversion für Android ab 11 auf ARM64, ARMv7 und x86_64. Die App verbindet Schichtkalender, freiwillige Standortstichproben und eine optionale Nettovorschau. Die Stichproben zeigen, ob das Telefon am festgelegten Arbeitsort war. Sie belegen weder die genaue Arbeitsdauer noch die Anwesenheit einer bestimmten Person.
+
+## 0.5.0 · Build 34 · 25.12.2026
+
+- **Statistik** neben Lohn oder über das Menü öffnen. Nach rechts zum Vorjahr und nach links zum neueren Jahr wischen. Jahresauswahl, Monatsverdienst, gesetzliches Netto, Überweisung, Rentenpunkt, Krankheit, Abzüge, Kalender und Konten.
+- Unter **Monatswerte** einen Monat antippen. Brutto, Netto, Überweisung und RV-Brutto (kumulierte Jahressumme bis zum Monat) erfassen. Unter Dokumente → Entgeltabrechnung → Statistikwerte prüfen lassen sich Vorschläge übernehmen. Einträge in der Statistik ändern die Lohnberechnung nicht. Fehlende Werte bleiben leer.
+- Die Rentenlinie zeigt das Durchschnittsentgelt. Der grüne Punkt kennzeichnet den ersten belegten Monat ab einem Punkt. Schätzung nach [§ 70 SGB VI](https://www.gesetze-im-internet.de/sgb_6/__70.html) und [Durchschnittsentgelten](https://www.gesetze-im-internet.de/sgb_6/anlage_1.html). Vergleichswerte 2020–2027, 2025 ab Januar 2027 aktualisiert. Kein amtlicher Rentenbescheid.
+- Die Krankheitsansicht bleibt offen. KS, AU, eAU und eindeutige ausgeschriebene Krankheitsangaben im ATOSS-Abwesenheitsfeld prüfen. Einzelne Zuschlagsbuchungen erzeugen keine Krankheitstage. Nur erfasste Tage fließen in die Quote ein.
+- **Info → Sicherung → Daten exportieren** speichert eine verschlüsselte JSON-Datei unter `/TTN_Apps/TTN_Schichtplaner` im internen Speicher. Einmal den Ordner TTN_Apps anlegen oder auswählen und freigeben. Die App legt den Unterordner an. Die gewünschten Bereiche auswählen, auch Kalender und Orte bei Bedarf. Passwort mit mindestens 12 Zeichen separat verwahren. Ohne Passwort ist keine Wiederherstellung möglich. AES-256-GCM, PBKDF2-HMAC-SHA256 mit 600.000 Durchläufen und zufälligem Salz.
+- Bei einer Neuinstallation die neueste lesbare Sicherung prüfen oder den Ordner erneut freigeben. Verschlüsselte Dateien werden nach Passworteingabe überprüft. Alternativ eine Datei wählen oder ohne Backup die Einrichtung starten. Frühere unverschlüsselte Sicherungen bleiben importierbar. Alte Versionen können neue Sicherungen nicht öffnen. Vor dem Import Bereiche und Ersetzungen prüfen. Bei unvollständiger Einrichtung verbleibende Schritte abschließen.
+- Seit 0.3.2 außerdem erweiterte Sprachbefehle mit Vorschau, Schichtverlegung, Zeitkonten, SAT, Sonderurlaub, Arbeitszeitregelungen, Winterurlaubsprüfung und Rückrechnungsvergleich. Ansprüche und Entgeltwerte vor Übernahme prüfen.
 
 ## Schichtfarben · 0.3.2
 
@@ -62,7 +72,7 @@ Bei der Sicherung zeigt „Lohnwerte anzeigen“ die einzelnen Beträge und Zusc
 
 Bei einem Angebot „Herunterladen“ wählen und ggf. in Android die Installation für TTN Schichtplaner freigeben. Die App prüft Paketnamen, Version und Signatur und startet die Android-Installation. Eine Systemabfrage bitte bestätigen. Nach erfolgreichem Update versucht die App wieder zu öffnen. Falls Android das verhindert, die Benachrichtigung antippen oder die App selbst öffnen.
 
-**Sicherung importieren** · Beim ersten Schritt der Einrichtung oder unter Info → Sicherung auswählen. Die Liste zeigt lesbare, geprüfte Sicherungen mit Datum und Anzahl der Werte. Die App merkt sich ausgewählte Sicherungsdateien, soweit der Speicheranbieter dies unterstützt. Für ältere Dateien oder nach einer Neuinstallation einmal „Sicherungsordner auswählen“ verwenden. Einen eigenen Unterordner mit den JSON-Dateien freigeben. Unterordner werden nicht durchsucht. Alternativ „Datei wählen“ antippen. Die Auswahl der Bereiche prüfen und erst dann übernehmen. Sicherungen enthalten möglicherweise private Daten und sind unverschlüsselt.
+**Sicherung importieren** · Unter Info → Sicherung oder beim Erststart die Sicherung wählen und die Bereiche vor Übernahme prüfen.
 
 ## Kartenstart · 0.2.2
 
@@ -164,7 +174,7 @@ Bei einer Neuinstallation fragt der Assistent die Einstellungen einzeln ab. Bei 
 
 ## Einrichtung sichern und übertragen · 0.1.7
 
-Unter **Info → Sicherung → Daten exportieren** Bereiche auswählen und die JSON-Datei an einem privaten Ort speichern. Sie ist unverschlüsselt und kann Lohn- und Steuerangaben enthalten. Orte und eigene Tageswerte lassen sich gesondert auswählen. Dokumente, GPS-Treffer, verbundene Kalenderkonten und Android-Freigaben werden nicht übertragen.
+Für verschlüsselte Sicherungen siehe 0.5.0. Dokumente, GPS-Treffer, verbundene Kalenderkonten und Android-Freigaben werden nicht übertragen.
 
 Beim ersten Start oder unter **Info → Sicherung → Sicherung importieren** die Datei wählen, Vorschau und Bereiche prüfen und mit **Übernehmen** bestätigen. Eine Sicherung mit ausgewähltem Schichtrhythmus beendet den Einrichtungsassistenten. Vorhandene Werte mit gleichem Schlüssel werden ersetzt, andere bleiben erhalten. Datierte Regeln und externe Schichtpläne können Vorrang haben. Lege vor dem Import eine eigene Sicherung an. Es werden nur TTN-Sicherungen im Format 1 bis 2 MiB akzeptiert.
 

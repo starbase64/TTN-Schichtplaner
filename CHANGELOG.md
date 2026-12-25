@@ -1,5 +1,15 @@
 # TTN Schichtplaner · Änderungsprotokoll
 
+## 0.5.0 · Build 34 · 25.12.2026
+
+- **Statistik** neben Lohn oder über das Menü öffnen. Nach rechts zum Vorjahr und nach links zum neueren Jahr wischen. Jahresauswahl, Monatsverdienst, gesetzliches Netto, Überweisung, Rentenpunkt, Krankheit, Abzüge, Kalender und Konten.
+- Unter **Monatswerte** einen Monat antippen. Brutto, Netto, Überweisung und RV-Brutto (kumulierte Jahressumme bis zum Monat) erfassen. Unter Dokumente → Entgeltabrechnung → Statistikwerte prüfen lassen sich Vorschläge übernehmen. Einträge in der Statistik ändern die Lohnberechnung nicht. Fehlende Werte bleiben leer.
+- Die Rentenlinie zeigt das Durchschnittsentgelt. Der grüne Punkt kennzeichnet den ersten belegten Monat ab einem Punkt. Schätzung nach [§ 70 SGB VI](https://www.gesetze-im-internet.de/sgb_6/__70.html) und [Durchschnittsentgelten](https://www.gesetze-im-internet.de/sgb_6/anlage_1.html). Vergleichswerte 2020–2027, 2025 ab Januar 2027 aktualisiert. Kein amtlicher Rentenbescheid.
+- Die Krankheitsansicht bleibt offen. KS, AU, eAU und eindeutige ausgeschriebene Krankheitsangaben im ATOSS-Abwesenheitsfeld prüfen. Einzelne Zuschlagsbuchungen erzeugen keine Krankheitstage. Nur erfasste Tage fließen in die Quote ein.
+- **Info → Sicherung → Daten exportieren** speichert eine verschlüsselte JSON-Datei unter `/TTN_Apps/TTN_Schichtplaner` im internen Speicher. Einmal den Ordner TTN_Apps anlegen oder auswählen und freigeben. Die App legt den Unterordner an. Die gewünschten Bereiche auswählen, auch Kalender und Orte bei Bedarf. Passwort mit mindestens 12 Zeichen separat verwahren. Ohne Passwort ist keine Wiederherstellung möglich. AES-256-GCM, PBKDF2-HMAC-SHA256 mit 600.000 Durchläufen und zufälligem Salz.
+- Bei einer Neuinstallation die neueste lesbare Sicherung prüfen oder den Ordner erneut freigeben. Verschlüsselte Dateien werden nach Passworteingabe überprüft. Alternativ eine Datei wählen oder ohne Backup die Einrichtung starten. Frühere unverschlüsselte Sicherungen bleiben importierbar. Alte Versionen können neue Sicherungen nicht öffnen. Vor dem Import Bereiche und Ersetzungen prüfen. Bei unvollständiger Einrichtung verbleibende Schritte abschließen.
+- Seit 0.3.2 außerdem erweiterte Sprachbefehle mit Vorschau, Schichtverlegung, Zeitkonten, SAT, Sonderurlaub, Arbeitszeitregelungen, Winterurlaubsprüfung und Rückrechnungsvergleich. Ansprüche und Entgeltwerte vor Übernahme prüfen.
+
 ## 0.3.2
 
 - Zehn unabhängig wählbare Schicht- und Ereignisfarben mit Vorschau im Assistenten und unter Schichtrhythmus.
